@@ -3,11 +3,6 @@
  "background": "https://lmarenkov99.github.io/img/mama-v-16/1901480-b.jpg",
  "menu": [
   {
-   "icon": "fiber-new",
-   "label": "Новые серии",
-   "data": "https://lmarenkov99.github.io/data/latest.json"
-  },
-  {
    "type": "separator",
    "label": "Шоу"
   },
