@@ -1,86 +1,202 @@
 {
- "type": "list",
+ "type": "pages",
  "headline": "Мама в 16 · 1 сезон",
+ "background": "https://img.u-tv.ru/u/storage/images/video/medium/xvtEPwIWqxyvTd22a9EGTT6zpQI5OkK0pSVDvXtV1762351866.webp@1200x672_10_fbbd1397d29825c867c72463dd527bebccc86d37.webp",
+ "flag": "mama-v-16-s1",
+ "refocus": 1,
  "template": {
-  "type": "separate",
-  "layout": "0,0,12,2",
+  "type": "default",
+  "layout": "0,0,3,2",
   "color": "msx-glass",
   "imageFiller": "cover",
-  "imageWidth": 3.2,
-  "truncation": "text"
+  "imageOverlay": 1,
+  "round": true,
+  "progressColor": "#e6007e"
  },
  "items": [
   {
-   "headline": "1 серия",
-   "text": "Валерии 17 лет, она живет в Краснодаре. Тусовки и дискотеки девушку не интересуют, у нее есть дела поважнее – лишить маму родительских прав… Мама Леры пьет, а девушка и ее брат привыкли жить в страхе. Защиту от матери Лера находит в отношениях с Игорем. Молодые люди начинают жить вместе, и вскоре Лера узнает, что беременна… Как теперь изменится жизнь девушки, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1896636",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/LIrtZX0LrbQxlQ0OEhe3FeWJoeUAz54PHf4zsHWY1724152912.webp@1200x672_10_c41511f39c01e2bf34649e1ecad3dfdd305607bc.webp",
-   "stamp": "71 мин",
-   "titleFooter": "28.02.2024",
+   "titleHeader": "1 серия",
+   "title": "Мама в 16",
+   "titleFooter": "71 мин · 28.02.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 1 серия",
-   "action": "video:https://media.u-tv.ru/videos/83914_linhdhApn5ym1vCc/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_linhdhApn5ym1vCc/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 1 серия",
+    "info:text": "Валерии 17 лет, она живет в Краснодаре. Тусовки и дискотеки девушку не интересуют, у нее есть дела поважнее – лишить маму родительских прав… Мама Леры пьет, а девушка и ее брат привыкли жить в страхе. Защиту от матери Лера находит в отношениях с Игорем. Молодые люди начинают жить вместе, и вскоре Лера узнает, что беременна… Как теперь изменится жизнь девушки, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/LIrtZX0LrbQxlQ0OEhe3FeWJoeUAz54PHf4zsHWY1724152912.webp@1200x672_10_c41511f39c01e2bf34649e1ecad3dfdd305607bc.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 1 серия",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/LIrtZX0LrbQxlQ0OEhe3FeWJoeUAz54PHf4zsHWY1724152912.webp@1200x672_10_c41511f39c01e2bf34649e1ecad3dfdd305607bc.webp"
+   }
   },
   {
-   "headline": "2 серия",
-   "text": "Жене 16 лет, она родилась в маленьком селе вблизи от границы с Китаем. Девушка росла в многодетной семье, на ее плечи ложилась забота и об обедах, и об огороде. Но однажды Жене удается вырваться из ежовых рукавиц мамы и деда и переехать в город. Там она влюбляется в Зоира и вскоре узнает, что беременна… Смотрите, что было дальше, в реалити «Мама в 16».",
+   "id": "mama-v-16-1896704",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/BI1oisK3eMgIIN1zM0GiclQnnfH9FGjWNvX5BTVd1784285440.webp@1200x672_10_c9ef04a84b7a21455e5e3afdfcf1e8d067cb248f.webp",
-   "stamp": "70 мин",
-   "titleFooter": "13.05.2024",
+   "titleHeader": "2 серия",
+   "title": "Мама в 16",
+   "titleFooter": "70 мин · 13.05.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 2 серия",
-   "action": "video:https://media.u-tv.ru/videos/83914_w1TGgMVw4tb3JVZ/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_w1TGgMVw4tb3JVZ/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 2 серия",
+    "info:text": "Жене 16 лет, она родилась в маленьком селе вблизи от границы с Китаем. Девушка росла в многодетной семье, на ее плечи ложилась забота и об обедах, и об огороде. Но однажды Жене удается вырваться из ежовых рукавиц мамы и деда и переехать в город. Там она влюбляется в Зоира и вскоре узнает, что беременна… Смотрите, что было дальше, в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/BI1oisK3eMgIIN1zM0GiclQnnfH9FGjWNvX5BTVd1784285440.webp@1200x672_10_c9ef04a84b7a21455e5e3afdfcf1e8d067cb248f.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 2 серия",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/BI1oisK3eMgIIN1zM0GiclQnnfH9FGjWNvX5BTVd1784285440.webp@1200x672_10_c9ef04a84b7a21455e5e3afdfcf1e8d067cb248f.webp"
+   }
   },
   {
-   "headline": "3 серия — Анна, Ростов-на-Дону",
-   "text": "Станица Хомутовская настолько маленькая, что все жители знают друг о друге всё. Вот и беременность 17-летней Ани скрыть не получилось. Теперь о ней говорит вся деревня: соседи считают, что Аня будущего ребенка нагуляла, а ее парню Жене в 16 лет семья не нужна и он скоро сбежит… Аня мечтает доказать жителям станицы обратное, а что из этого получится, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1896767",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/J35ad6vEWNjWRXKoStb1k9CrzcfbboLZYi37WhqO1784286498.webp@1200x672_10_e03efbe3bb22b397f12d206b0e60a4bd55156483.webp",
-   "stamp": "73 мин",
-   "titleFooter": "13.03.2024",
+   "titleHeader": "3 серия",
+   "title": "Анна, Ростов-на-Дону",
+   "titleFooter": "73 мин · 13.03.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 3 серия — Анна, Ростов-на-Дону",
-   "action": "video:https://media.u-tv.ru/videos/83914_r2blKHHbxQNoeGJa/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_r2blKHHbxQNoeGJa/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 3 серия — Анна, Ростов-на-Дону",
+    "info:text": "Станица Хомутовская настолько маленькая, что все жители знают друг о друге всё. Вот и беременность 17-летней Ани скрыть не получилось. Теперь о ней говорит вся деревня: соседи считают, что Аня будущего ребенка нагуляла, а ее парню Жене в 16 лет семья не нужна и он скоро сбежит… Аня мечтает доказать жителям станицы обратное, а что из этого получится, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/J35ad6vEWNjWRXKoStb1k9CrzcfbboLZYi37WhqO1784286498.webp@1200x672_10_e03efbe3bb22b397f12d206b0e60a4bd55156483.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 3 серия — Анна, Ростов-на-Дону",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/J35ad6vEWNjWRXKoStb1k9CrzcfbboLZYi37WhqO1784286498.webp@1200x672_10_e03efbe3bb22b397f12d206b0e60a4bd55156483.webp"
+   }
   },
   {
-   "headline": "4 серия — Олеся, Екатеринбург",
-   "text": "Олеся – гроза Екатеринбурга. Из-за своих выходок она нередко попадает в отделение полиции. А вот парень Олеси, Володя, сильно отличается от её окружения: он скромный, не пьёт алкоголь... Правда, у него есть брат, который бросил свою беременную девушку. Олеся боится, что её ждёт та же судьба – ведь она тоже беременна. Поступит ли Володя так же, смотрите в «Мама в 16».",
+   "id": "mama-v-16-1896792",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/eVR4LkuYqIzmF8XjudgEdPsflU6e9CFRzBlK90ai1724153162.webp@1200x672_10_6ab478234fc9344283750e61a348d603b63b8dc3.webp",
-   "stamp": "79 мин",
-   "titleFooter": "20.03.2024",
+   "titleHeader": "4 серия",
+   "title": "Олеся, Екатеринбург",
+   "titleFooter": "79 мин · 20.03.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 4 серия — Олеся, Екатеринбург",
-   "action": "video:https://media.u-tv.ru/videos/83914_xifFm3ITM8e9Trf/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_xifFm3ITM8e9Trf/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 4 серия — Олеся, Екатеринбург",
+    "info:text": "Олеся – гроза Екатеринбурга. Из-за своих выходок она нередко попадает в отделение полиции. А вот парень Олеси, Володя, сильно отличается от её окружения: он скромный, не пьёт алкоголь... Правда, у него есть брат, который бросил свою беременную девушку. Олеся боится, что её ждёт та же судьба – ведь она тоже беременна. Поступит ли Володя так же, смотрите в «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/eVR4LkuYqIzmF8XjudgEdPsflU6e9CFRzBlK90ai1724153162.webp@1200x672_10_6ab478234fc9344283750e61a348d603b63b8dc3.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 4 серия — Олеся, Екатеринбург",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/eVR4LkuYqIzmF8XjudgEdPsflU6e9CFRzBlK90ai1724153162.webp@1200x672_10_6ab478234fc9344283750e61a348d603b63b8dc3.webp"
+   }
   },
   {
-   "headline": "5 серия — Юлия, Новосибирск",
-   "text": "Юля шла на золотую медаль в школе и мечтала в будущем открыть свою кондитерскую. Одноклассники называли ее ботаником и занудой, зато Юлей гордилась мама – пока девушка не встретила забитого татуировками Ваню. С ним Юля сначала стала пропускать уроки, а потом и вовсе перевелась на домашнее обучение, ведь ей предстоит стать мамой… Не пропустите новый выпуск реалити «Мама в 16».",
+   "id": "mama-v-16-1896857",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/RiLj28sJrNwpK32NSbxTAiPZZIHis2kIdlvqOkK11724153276.webp@1200x672_10_41f829c40c945c5101e6fec1b22885b9b308ce7c.webp",
-   "stamp": "71 мин",
-   "titleFooter": "13.05.2024",
+   "titleHeader": "5 серия",
+   "title": "Юлия, Новосибирск",
+   "titleFooter": "71 мин · 13.05.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 5 серия — Юлия, Новосибирск",
-   "action": "video:https://media.u-tv.ru/videos/83914_vCF7LkaHHy5OTOA/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_vCF7LkaHHy5OTOA/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 5 серия — Юлия, Новосибирск",
+    "info:text": "Юля шла на золотую медаль в школе и мечтала в будущем открыть свою кондитерскую. Одноклассники называли ее ботаником и занудой, зато Юлей гордилась мама – пока девушка не встретила забитого татуировками Ваню. С ним Юля сначала стала пропускать уроки, а потом и вовсе перевелась на домашнее обучение, ведь ей предстоит стать мамой… Не пропустите новый выпуск реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/RiLj28sJrNwpK32NSbxTAiPZZIHis2kIdlvqOkK11724153276.webp@1200x672_10_41f829c40c945c5101e6fec1b22885b9b308ce7c.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 5 серия — Юлия, Новосибирск",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/RiLj28sJrNwpK32NSbxTAiPZZIHis2kIdlvqOkK11724153276.webp@1200x672_10_41f829c40c945c5101e6fec1b22885b9b308ce7c.webp"
+   }
   },
   {
-   "headline": "6 серия — Сабина, Таганрог",
-   "text": "Когда Сабина не смогла найти общий язык с отчимом, мама отправила её к отцу в Москву. Там девушка и познакомилась со своим будущим парнем Максимом. Молодые люди вскоре стали жить вместе, а ещё через какое-то время Сабина забеременела… В процессе совместной жизни выясняется, что Максим безответственно относится к работе. Как это скажется на отношениях пары? Смотрите в «Мама в 16».",
+   "id": "mama-v-16-1896888",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/tlYFqHlQZ1xOMYGAAoRCqfUoIMrCXXQCQ6TQT0Mj1784286868.webp@1200x672_10_f909c9d0f3e791655a97307ad1e76215919d9c7f.webp",
-   "stamp": "77 мин",
-   "titleFooter": "13.05.2024",
+   "titleHeader": "6 серия",
+   "title": "Сабина, Таганрог",
+   "titleFooter": "77 мин · 13.05.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 6 серия — Сабина, Таганрог",
-   "action": "video:https://media.u-tv.ru/videos/83914_C58ltxSY3qki2uy9/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_C58ltxSY3qki2uy9/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 6 серия — Сабина, Таганрог",
+    "info:text": "Когда Сабина не смогла найти общий язык с отчимом, мама отправила её к отцу в Москву. Там девушка и познакомилась со своим будущим парнем Максимом. Молодые люди вскоре стали жить вместе, а ещё через какое-то время Сабина забеременела… В процессе совместной жизни выясняется, что Максим безответственно относится к работе. Как это скажется на отношениях пары? Смотрите в «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/tlYFqHlQZ1xOMYGAAoRCqfUoIMrCXXQCQ6TQT0Mj1784286868.webp@1200x672_10_f909c9d0f3e791655a97307ad1e76215919d9c7f.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 6 серия — Сабина, Таганрог",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/tlYFqHlQZ1xOMYGAAoRCqfUoIMrCXXQCQ6TQT0Mj1784286868.webp@1200x672_10_f909c9d0f3e791655a97307ad1e76215919d9c7f.webp"
+   }
   },
   {
-   "headline": "7 серия — Анастасия, Саратов",
-   "text": "Насте 16 лет, она живёт в Саратове. У неё непростой характер: иногда она милая и добрая, иногда – вспыльчивая и требовательная. У девушки трудная ситуация в семье – её мама лишена родительских прав. Но именно благодаря маме Настя познакомилась со своим парнем Никитой, от которого она вскоре забеременела… Как отреагируют близкие и что ждёт пару дальше, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1896921",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/KcZHtly52ZVIYHMhUP7VBKCxDceqXIksemOOmASg1784286970.webp@1200x672_10_3ff3aff13597fdd027e235239b59619b3377c9b7.webp",
-   "stamp": "75 мин",
-   "titleFooter": "10.04.2024",
+   "titleHeader": "7 серия",
+   "title": "Анастасия, Саратов",
+   "titleFooter": "75 мин · 10.04.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 7 серия — Анастасия, Саратов",
-   "action": "video:https://media.u-tv.ru/videos/83914_dKuEkBX3gIWeiRWG/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_dKuEkBX3gIWeiRWG/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 7 серия — Анастасия, Саратов",
+    "info:text": "Насте 16 лет, она живёт в Саратове. У неё непростой характер: иногда она милая и добрая, иногда – вспыльчивая и требовательная. У девушки трудная ситуация в семье – её мама лишена родительских прав. Но именно благодаря маме Настя познакомилась со своим парнем Никитой, от которого она вскоре забеременела… Как отреагируют близкие и что ждёт пару дальше, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/KcZHtly52ZVIYHMhUP7VBKCxDceqXIksemOOmASg1784286970.webp@1200x672_10_3ff3aff13597fdd027e235239b59619b3377c9b7.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 7 серия — Анастасия, Саратов",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/KcZHtly52ZVIYHMhUP7VBKCxDceqXIksemOOmASg1784286970.webp@1200x672_10_3ff3aff13597fdd027e235239b59619b3377c9b7.webp"
+   }
   },
   {
-   "headline": "8 серия — Арина, Кирсанов",
-   "text": "Арине 16 лет, она из города Кирсанов Тамбовской области. Девушка не работает и не учится, предпочитая проводить время либо дома, либо на тусовках. Арина состоит в отношениях на расстоянии с 24-летним Колей, который живёт в Москве. Девушка ещё не знает, что Коля принял решение о расставании, зато узнает другую новость: она беременна… Смотрите новый выпуск шоу «Мама в 16».",
+   "id": "mama-v-16-1896950",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/xvtEPwIWqxyvTd22a9EGTT6zpQI5OkK0pSVDvXtV1762351866.webp@1200x672_10_fbbd1397d29825c867c72463dd527bebccc86d37.webp",
-   "stamp": "68 мин",
-   "titleFooter": "13.05.2024",
+   "titleHeader": "8 серия",
+   "title": "Арина, Кирсанов",
+   "titleFooter": "68 мин · 13.05.2024",
    "playerLabel": "Мама в 16 · 1 сезон, 8 серия — Арина, Кирсанов",
-   "action": "video:https://media.u-tv.ru/videos/83914_IsAvzrW1gmsK6OUi/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_IsAvzrW1gmsK6OUi/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 1 сезон, 8 серия — Арина, Кирсанов",
+    "info:text": "Арине 16 лет, она из города Кирсанов Тамбовской области. Девушка не работает и не учится, предпочитая проводить время либо дома, либо на тусовках. Арина состоит в отношениях на расстоянии с 24-летним Колей, который живёт в Москве. Девушка ещё не знает, что Коля принял решение о расставании, зато узнает другую новость: она беременна… Смотрите новый выпуск шоу «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/xvtEPwIWqxyvTd22a9EGTT6zpQI5OkK0pSVDvXtV1762351866.webp@1200x672_10_fbbd1397d29825c867c72463dd527bebccc86d37.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 1 сезон, 8 серия — Арина, Кирсанов",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/xvtEPwIWqxyvTd22a9EGTT6zpQI5OkK0pSVDvXtV1762351866.webp@1200x672_10_fbbd1397d29825c867c72463dd527bebccc86d37.webp"
+   }
   }
  ]
 }

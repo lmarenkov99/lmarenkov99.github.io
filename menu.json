@@ -1,6 +1,12 @@
 {
  "headline": "Домашний кинотеатр",
+ "background": "https://img.u-tv.ru/u/storage/images/video/medium/s3zYlVqgBy09pzHTSOeV3Pw8Y06LiErDS6wjZIkG1796053943.webp@1200x672_10_9188c73a0a2c8062359fd81c1ef44c6d4d16ca77.webp",
  "menu": [
+  {
+   "icon": "fiber-new",
+   "label": "Новые серии",
+   "data": "https://lmarenkov99.github.io/data/latest.json"
+  },
   {
    "type": "separator",
    "label": "Шоу"

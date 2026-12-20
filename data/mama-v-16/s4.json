@@ -1,68 +1,156 @@
 {
- "type": "list",
+ "type": "pages",
  "headline": "Мама в 16 · 4 сезон",
+ "background": "https://img.u-tv.ru/u/storage/images/video/medium/9fvexaA2OzbGd8YN1764167241.webp@1200x672_10_8c7b4313698a616c1d2a754e720756d57ad1963a.webp",
+ "flag": "mama-v-16-s4",
+ "refocus": 1,
  "template": {
-  "type": "separate",
-  "layout": "0,0,12,2",
+  "type": "default",
+  "layout": "0,0,3,2",
   "color": "msx-glass",
   "imageFiller": "cover",
-  "imageWidth": 3.2,
-  "truncation": "text"
+  "imageOverlay": 1,
+  "round": true,
+  "progressColor": "#e6007e"
  },
  "items": [
   {
-   "headline": "1 серия — Вероника, Томск",
-   "text": "Веронике 16 лет, она живёт в городе Томск. Папа девушки настаивает на том, чтобы дочь получила образование, но у Вероники есть дела поинтереснее, чем учёба, – проводить время со своим молодым человеком, 20-летним Артёмом. Эти отношения обернутся для Вероники ранней беременностью…",
+   "id": "mama-v-16-1898730",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/bjBmCQPDm6MzSHXSXiN75u34z66LGDmfiKCV8x0c1761129688.webp@1200x672_10_6a12497b723be21efcaf543c4c4208c6ef2a5c74.webp",
-   "stamp": "72 мин",
-   "titleFooter": "22.10.2025",
+   "titleHeader": "1 серия",
+   "title": "Вероника, Томск",
+   "titleFooter": "72 мин · 22.10.2025",
    "playerLabel": "Мама в 16 · 4 сезон, 1 серия — Вероника, Томск",
-   "action": "video:https://media.u-tv.ru/videos/83914_Ew7ugzedBYi2OH4T/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_Ew7ugzedBYi2OH4T/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 4 сезон, 1 серия — Вероника, Томск",
+    "info:text": "Веронике 16 лет, она живёт в городе Томск. Папа девушки настаивает на том, чтобы дочь получила образование, но у Вероники есть дела поинтереснее, чем учёба, – проводить время со своим молодым человеком, 20-летним Артёмом. Эти отношения обернутся для Вероники ранней беременностью…",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/bjBmCQPDm6MzSHXSXiN75u34z66LGDmfiKCV8x0c1761129688.webp@1200x672_10_6a12497b723be21efcaf543c4c4208c6ef2a5c74.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 4 сезон, 1 серия — Вероника, Томск",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/bjBmCQPDm6MzSHXSXiN75u34z66LGDmfiKCV8x0c1761129688.webp@1200x672_10_6a12497b723be21efcaf543c4c4208c6ef2a5c74.webp"
+   }
   },
   {
-   "headline": "2 серия — Анастасия, Уфа",
-   "text": "Насте 17 лет, она живёт в Уфе. Родители девушки в разводе: она живёт с мамой, а папа работает на Севере. Парня Насти зовут Андрей, ему 22 года. Родители Андрея в ужасе от его выбора – им совсем не нравится Настя. Но им придётся принять девушку, ведь она беременна от Андрея…",
+   "id": "mama-v-16-1898737",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/tm3WKEK22wmROmYs1761745293.webp@1200x672_10_62a46ac4383b203726b6d497ce0a158ab8c77ec0.webp",
-   "stamp": "73 мин",
-   "titleFooter": "29.10.2025",
+   "titleHeader": "2 серия",
+   "title": "Анастасия, Уфа",
+   "titleFooter": "73 мин · 29.10.2025",
    "playerLabel": "Мама в 16 · 4 сезон, 2 серия — Анастасия, Уфа",
-   "action": "video:https://media.u-tv.ru/videos/83914_ikM1dCJHtFPRPPwR/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_ikM1dCJHtFPRPPwR/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 4 сезон, 2 серия — Анастасия, Уфа",
+    "info:text": "Насте 17 лет, она живёт в Уфе. Родители девушки в разводе: она живёт с мамой, а папа работает на Севере. Парня Насти зовут Андрей, ему 22 года. Родители Андрея в ужасе от его выбора – им совсем не нравится Настя. Но им придётся принять девушку, ведь она беременна от Андрея…",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/tm3WKEK22wmROmYs1761745293.webp@1200x672_10_62a46ac4383b203726b6d497ce0a158ab8c77ec0.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 4 сезон, 2 серия — Анастасия, Уфа",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/tm3WKEK22wmROmYs1761745293.webp@1200x672_10_62a46ac4383b203726b6d497ce0a158ab8c77ec0.webp"
+   }
   },
   {
-   "headline": "3 серия — Софья, Большой Камень",
-   "text": "Софье 17, она из города Большой Камень Приморского края. Мама девушки считает. что дочери нужно получить образование и пойти работать на завод, но Софья не согласна с ней: по её мнению, женщины должны не работать, а воспитывать детей. Кажется, мечтам мамы Софьи не суждено сбыться, ведь дочка уже беременна…",
+   "id": "mama-v-16-1898752",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/EjvGeBXP0mCLDlG1ubX0ZUmoRrivf6ceCEurvICr1762874969.webp@1200x672_10_da1e6bef9108282e473b4091cd5c141fdf5dd074.webp",
-   "stamp": "69 мин",
-   "titleFooter": "05.11.2025",
+   "titleHeader": "3 серия",
+   "title": "Софья, Большой Камень",
+   "titleFooter": "69 мин · 05.11.2025",
    "playerLabel": "Мама в 16 · 4 сезон, 3 серия — Софья, Большой Камень",
-   "action": "video:https://media.u-tv.ru/videos/83914_3hQf7jRycWubTroM/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_3hQf7jRycWubTroM/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 4 сезон, 3 серия — Софья, Большой Камень",
+    "info:text": "Софье 17, она из города Большой Камень Приморского края. Мама девушки считает. что дочери нужно получить образование и пойти работать на завод, но Софья не согласна с ней: по её мнению, женщины должны не работать, а воспитывать детей. Кажется, мечтам мамы Софьи не суждено сбыться, ведь дочка уже беременна…",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/EjvGeBXP0mCLDlG1ubX0ZUmoRrivf6ceCEurvICr1762874969.webp@1200x672_10_da1e6bef9108282e473b4091cd5c141fdf5dd074.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 4 сезон, 3 серия — Софья, Большой Камень",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/EjvGeBXP0mCLDlG1ubX0ZUmoRrivf6ceCEurvICr1762874969.webp@1200x672_10_da1e6bef9108282e473b4091cd5c141fdf5dd074.webp"
+   }
   },
   {
-   "headline": "4 серия — Мария, Балашиха",
-   "text": "Маше 15 лет, и у неё очень активная жизнь: она президент школы и волонтёр в приюте для животных. Но, кажется, совсем скоро в жизни девушки произойдут большие изменения, ведь Маша забеременела от своего 17-летнего парня Ромы…",
+   "id": "mama-v-16-1898769",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/Soa0LRti03tTShTh1762959675.webp@1200x672_10_b46c7ae7616a8166e457e4de2650206a59cb496e.webp",
-   "stamp": "72 мин",
-   "titleFooter": "12.11.2025",
+   "titleHeader": "4 серия",
+   "title": "Мария, Балашиха",
+   "titleFooter": "72 мин · 12.11.2025",
    "playerLabel": "Мама в 16 · 4 сезон, 4 серия — Мария, Балашиха",
-   "action": "video:https://media.u-tv.ru/videos/83914_KOZcR1qgPQm4W7X0/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_KOZcR1qgPQm4W7X0/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 4 сезон, 4 серия — Мария, Балашиха",
+    "info:text": "Маше 15 лет, и у неё очень активная жизнь: она президент школы и волонтёр в приюте для животных. Но, кажется, совсем скоро в жизни девушки произойдут большие изменения, ведь Маша забеременела от своего 17-летнего парня Ромы…",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/Soa0LRti03tTShTh1762959675.webp@1200x672_10_b46c7ae7616a8166e457e4de2650206a59cb496e.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 4 сезон, 4 серия — Мария, Балашиха",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/Soa0LRti03tTShTh1762959675.webp@1200x672_10_b46c7ae7616a8166e457e4de2650206a59cb496e.webp"
+   }
   },
   {
-   "headline": "5 серия — Ева",
-   "text": "Еве 15 лет, и у неё большая семья, которую поднимает папа девушки, – её мама ушла к другому мужчине. Ева очень уважает папу, но как она сообщит ему о своей беременности? Тем более что отец ребёнка Евы находится в СИЗО…",
+   "id": "mama-v-16-1898796",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/qRj2aapXUHAr4w7I1763560000.webp@1200x672_10_ad859aee57fc3cb837a7f6e662a4c1215c43a635.webp",
-   "stamp": "72 мин",
-   "titleFooter": "19.11.2025",
+   "titleHeader": "5 серия",
+   "title": "Ева",
+   "titleFooter": "72 мин · 19.11.2025",
    "playerLabel": "Мама в 16 · 4 сезон, 5 серия — Ева",
-   "action": "video:https://media.u-tv.ru/videos/83914_KFZl6AI9PJ3AwgQl/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_KFZl6AI9PJ3AwgQl/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 4 сезон, 5 серия — Ева",
+    "info:text": "Еве 15 лет, и у неё большая семья, которую поднимает папа девушки, – её мама ушла к другому мужчине. Ева очень уважает папу, но как она сообщит ему о своей беременности? Тем более что отец ребёнка Евы находится в СИЗО…",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/qRj2aapXUHAr4w7I1763560000.webp@1200x672_10_ad859aee57fc3cb837a7f6e662a4c1215c43a635.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 4 сезон, 5 серия — Ева",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/qRj2aapXUHAr4w7I1763560000.webp@1200x672_10_ad859aee57fc3cb837a7f6e662a4c1215c43a635.webp"
+   }
   },
   {
-   "headline": "6 серия — Виктория, Люберцы",
-   "text": "Вике 16 лет, до 7 класса она жила с папой и была пацанкой. Из-за влияния плохой компании девушка даже состояла на учёте в ПДН. Но однажды Вика решила начать все с чистого листа и уехала к маме в Москву. И кажется, у неё получилось полностью изменить свою жизнь, ведь Вика ждёт ребёнка…",
+   "id": "mama-v-16-1898814",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/9fvexaA2OzbGd8YN1764167241.webp@1200x672_10_8c7b4313698a616c1d2a754e720756d57ad1963a.webp",
-   "stamp": "73 мин",
-   "titleFooter": "26.11.2025",
+   "titleHeader": "6 серия",
+   "title": "Виктория, Люберцы",
+   "titleFooter": "73 мин · 26.11.2025",
    "playerLabel": "Мама в 16 · 4 сезон, 6 серия — Виктория, Люберцы",
-   "action": "video:https://media.u-tv.ru/videos/83914_oTwl6CvOpj2ltyD3/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_oTwl6CvOpj2ltyD3/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 4 сезон, 6 серия — Виктория, Люберцы",
+    "info:text": "Вике 16 лет, до 7 класса она жила с папой и была пацанкой. Из-за влияния плохой компании девушка даже состояла на учёте в ПДН. Но однажды Вика решила начать все с чистого листа и уехала к маме в Москву. И кажется, у неё получилось полностью изменить свою жизнь, ведь Вика ждёт ребёнка…",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/9fvexaA2OzbGd8YN1764167241.webp@1200x672_10_8c7b4313698a616c1d2a754e720756d57ad1963a.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 4 сезон, 6 серия — Виктория, Люберцы",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/9fvexaA2OzbGd8YN1764167241.webp@1200x672_10_8c7b4313698a616c1d2a754e720756d57ad1963a.webp"
+   }
   }
  ]
 }

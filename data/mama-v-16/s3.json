@@ -1,104 +1,248 @@
 {
- "type": "list",
+ "type": "pages",
  "headline": "Мама в 16 · 3 сезон",
+ "background": "https://img.u-tv.ru/u/storage/images/video/medium/cJXZvso8eRAG00NtT9hIVHjmlNBaC1dyLhpoBzcf1750772631.webp@1200x672_10_f7d367c4f6653deeeabd6a016d3bb9d5e2fb58fe.webp",
+ "flag": "mama-v-16-s3",
+ "refocus": 1,
  "template": {
-  "type": "separate",
-  "layout": "0,0,12,2",
+  "type": "default",
+  "layout": "0,0,3,2",
   "color": "msx-glass",
   "imageFiller": "cover",
-  "imageWidth": 3.2,
-  "truncation": "text"
+  "imageOverlay": 1,
+  "round": true,
+  "progressColor": "#e6007e"
  },
  "items": [
   {
-   "headline": "1 серия — Виолетта, Самара",
-   "text": "Виолетте 14 лет, она из Самары. Девушка живёт в коммуналке вместе с мамой, отчимом и младшим братом. Но так было не всегда: родив Виолетту в 16 лет, её мама отдала дочь на воспитание бабушке. Думала ли Виолетта, что когда-то повторит судьбу своей мамы? Едва ли. Но в 14 лет девушка неожиданно понимает, что беременна… Что будет дальше, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898018",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/3h9ZlZ6RSYvG8BY0hHhqIo4EhxKWkqs78SgAP5dw1750772709.webp@1200x672_10_2322587f2f8f63ca12df933bb7d5e1b67a3ebd85.webp",
-   "stamp": "73 мин",
-   "titleFooter": "26.02.2025",
+   "titleHeader": "1 серия",
+   "title": "Виолетта, Самара",
+   "titleFooter": "73 мин · 26.02.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 1 серия — Виолетта, Самара",
-   "action": "video:https://media.u-tv.ru/videos/83914_p65exTfZ0UpuBoEK/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_p65exTfZ0UpuBoEK/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 1 серия — Виолетта, Самара",
+    "info:text": "Виолетте 14 лет, она из Самары. Девушка живёт в коммуналке вместе с мамой, отчимом и младшим братом. Но так было не всегда: родив Виолетту в 16 лет, её мама отдала дочь на воспитание бабушке. Думала ли Виолетта, что когда-то повторит судьбу своей мамы? Едва ли. Но в 14 лет девушка неожиданно понимает, что беременна… Что будет дальше, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/3h9ZlZ6RSYvG8BY0hHhqIo4EhxKWkqs78SgAP5dw1750772709.webp@1200x672_10_2322587f2f8f63ca12df933bb7d5e1b67a3ebd85.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 1 серия — Виолетта, Самара",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/3h9ZlZ6RSYvG8BY0hHhqIo4EhxKWkqs78SgAP5dw1750772709.webp@1200x672_10_2322587f2f8f63ca12df933bb7d5e1b67a3ebd85.webp"
+   }
   },
   {
-   "headline": "2 серия — Виктория, Казань",
-   "text": "Вике 16 лет, она окончила 9 классов и пока не знает, чем хочет заниматься дальше. Парень Вики, Никита, поступил в колледж в Санкт-Петербург, и теперь девушка боится, что он там про неё забудет. Но выясняется, что жизни Вики и её возлюбленного теперь очень тесно связаны – девушка ждёт ребёнка… Что будет дальше, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898031",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/HgaQ8IPihFMPaJJ8EJE4PCZ4whtqZmjEWCmeuR2c1750772702.webp@1200x672_10_b50b18d96dcabfce0884733427a86a7dc1e685fb.webp",
-   "stamp": "71 мин",
-   "titleFooter": "05.03.2025",
+   "titleHeader": "2 серия",
+   "title": "Виктория, Казань",
+   "titleFooter": "71 мин · 05.03.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 2 серия — Виктория, Казань",
-   "action": "video:https://media.u-tv.ru/videos/83914_FEGiLlhBeJVZ4Gq8/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_FEGiLlhBeJVZ4Gq8/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 2 серия — Виктория, Казань",
+    "info:text": "Вике 16 лет, она окончила 9 классов и пока не знает, чем хочет заниматься дальше. Парень Вики, Никита, поступил в колледж в Санкт-Петербург, и теперь девушка боится, что он там про неё забудет. Но выясняется, что жизни Вики и её возлюбленного теперь очень тесно связаны – девушка ждёт ребёнка… Что будет дальше, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/HgaQ8IPihFMPaJJ8EJE4PCZ4whtqZmjEWCmeuR2c1750772702.webp@1200x672_10_b50b18d96dcabfce0884733427a86a7dc1e685fb.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 2 серия — Виктория, Казань",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/HgaQ8IPihFMPaJJ8EJE4PCZ4whtqZmjEWCmeuR2c1750772702.webp@1200x672_10_b50b18d96dcabfce0884733427a86a7dc1e685fb.webp"
+   }
   },
   {
-   "headline": "3 серия — Эрика, Иркутск",
-   "text": "Эрике 17 лет, она живёт в Иркутске. Девушка рано осталась без родителей, поэтому её воспитала строгая бабушка. В школе Эрика увидела Егора и влюбилась в него – именно к нему она переехала от бабушки, чтобы не оставаться там, где ей некомфортно. Но вскоре Эрика узнает, что она беременна, а Егор с его мамой будут настаивать на тесте ДНК… Что будет дальше, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898052",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/TWhFZAPsEA52wg8QlKB9vrrs7yTLkXGKxNsb59zq1750772697.webp@1200x672_10_018f3b607ac1a9becd460d0bfbec4c113d6f3627.webp",
-   "stamp": "73 мин",
-   "titleFooter": "12.03.2025",
+   "titleHeader": "3 серия",
+   "title": "Эрика, Иркутск",
+   "titleFooter": "73 мин · 12.03.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 3 серия — Эрика, Иркутск",
-   "action": "video:https://media.u-tv.ru/videos/83914_tS830odJneK2c9li/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_tS830odJneK2c9li/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 3 серия — Эрика, Иркутск",
+    "info:text": "Эрике 17 лет, она живёт в Иркутске. Девушка рано осталась без родителей, поэтому её воспитала строгая бабушка. В школе Эрика увидела Егора и влюбилась в него – именно к нему она переехала от бабушки, чтобы не оставаться там, где ей некомфортно. Но вскоре Эрика узнает, что она беременна, а Егор с его мамой будут настаивать на тесте ДНК… Что будет дальше, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/TWhFZAPsEA52wg8QlKB9vrrs7yTLkXGKxNsb59zq1750772697.webp@1200x672_10_018f3b607ac1a9becd460d0bfbec4c113d6f3627.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 3 серия — Эрика, Иркутск",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/TWhFZAPsEA52wg8QlKB9vrrs7yTLkXGKxNsb59zq1750772697.webp@1200x672_10_018f3b607ac1a9becd460d0bfbec4c113d6f3627.webp"
+   }
   },
   {
-   "headline": "4 серия — Алина, Новокузнецк",
-   "text": "Алине 17 лет, она из Новокузнецка – живёт в общежитии с родителями и младшими братьями. У девушки натянутые отношения с отцом, хоть его слово и закон в её семье. Но, кажется, теперь Алине самой придётся строить новую семью – в 17 лет она забеременела от своего парня, 21-летнего Кирилла… Что будет дальше, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898073",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/hlEXi5OcgmUlNu69MDYCMPC9Oecbv0xubRHiam8r1750772691.webp@1200x672_10_700cb0575a1ee19d28317a3a9d502accfb9afcd8.webp",
-   "stamp": "66 мин",
-   "titleFooter": "19.03.2025",
+   "titleHeader": "4 серия",
+   "title": "Алина, Новокузнецк",
+   "titleFooter": "66 мин · 19.03.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 4 серия — Алина, Новокузнецк",
-   "action": "video:https://media.u-tv.ru/videos/83914_DPAi4Nh2TQvdxr2/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_DPAi4Nh2TQvdxr2/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 4 серия — Алина, Новокузнецк",
+    "info:text": "Алине 17 лет, она из Новокузнецка – живёт в общежитии с родителями и младшими братьями. У девушки натянутые отношения с отцом, хоть его слово и закон в её семье. Но, кажется, теперь Алине самой придётся строить новую семью – в 17 лет она забеременела от своего парня, 21-летнего Кирилла… Что будет дальше, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/hlEXi5OcgmUlNu69MDYCMPC9Oecbv0xubRHiam8r1750772691.webp@1200x672_10_700cb0575a1ee19d28317a3a9d502accfb9afcd8.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 4 серия — Алина, Новокузнецк",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/hlEXi5OcgmUlNu69MDYCMPC9Oecbv0xubRHiam8r1750772691.webp@1200x672_10_700cb0575a1ee19d28317a3a9d502accfb9afcd8.webp"
+   }
   },
   {
-   "headline": "5 серия — Вероника, Екатеринбург",
-   "text": "Веронике 17 лет, она из Екатеринбурга. В 9 классе девушка оставалась в школе на второй год, но, несмотря на это, у неё хорошие отношения с мамой: Вероника следит за младшей сестрой, а мама разрешила парню дочки жить с ними. Но как семья героини воспримет новость о её ранней беременности? Смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898086",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/ZBhJFny9iQVA9oIfttJ0VB8iX5FEU1g1Ir5TeE6N1750772683.webp@1200x672_10_782642bb3ae81f4e5f8ea979b9ee0bc0a76a4080.webp",
-   "stamp": "71 мин",
-   "titleFooter": "26.03.2025",
+   "titleHeader": "5 серия",
+   "title": "Вероника, Екатеринбург",
+   "titleFooter": "71 мин · 26.03.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 5 серия — Вероника, Екатеринбург",
-   "action": "video:https://media.u-tv.ru/videos/83914_Epsv0HEpbLU9m97j/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_Epsv0HEpbLU9m97j/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 5 серия — Вероника, Екатеринбург",
+    "info:text": "Веронике 17 лет, она из Екатеринбурга. В 9 классе девушка оставалась в школе на второй год, но, несмотря на это, у неё хорошие отношения с мамой: Вероника следит за младшей сестрой, а мама разрешила парню дочки жить с ними. Но как семья героини воспримет новость о её ранней беременности? Смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/ZBhJFny9iQVA9oIfttJ0VB8iX5FEU1g1Ir5TeE6N1750772683.webp@1200x672_10_782642bb3ae81f4e5f8ea979b9ee0bc0a76a4080.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 5 серия — Вероника, Екатеринбург",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/ZBhJFny9iQVA9oIfttJ0VB8iX5FEU1g1Ir5TeE6N1750772683.webp@1200x672_10_782642bb3ae81f4e5f8ea979b9ee0bc0a76a4080.webp"
+   }
   },
   {
-   "headline": "6 серия — Алина, Томская область",
-   "text": "Алине 16 лет, она живёт в посёлке Самусь Томской области. Девушка играет на фортепиано и хочет поступить в театральный. Но, кажется, Алине придётся отложить свою мечту на потом, ведь она беременна от своего парня Гены. Ему 19 лет, он окончил 9 классов и трудится разнорабочим. Родителям Алины Гена не нравится, а смогут ли они принять его, узнав о ребёнке, смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898101",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/Gtbu0lHiM4MbTwFIWY9QJ7HWnxASsOjvnvkzdjA61750772658.webp@1200x672_10_9937fd21f236ca4647065882be12692988efc4f2.webp",
-   "stamp": "72 мин",
-   "titleFooter": "02.04.2025",
+   "titleHeader": "6 серия",
+   "title": "Алина, Томская область",
+   "titleFooter": "72 мин · 02.04.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 6 серия — Алина, Томская область",
-   "action": "video:https://media.u-tv.ru/videos/83914_TQNAyoOrWRx9YCw/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_TQNAyoOrWRx9YCw/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 6 серия — Алина, Томская область",
+    "info:text": "Алине 16 лет, она живёт в посёлке Самусь Томской области. Девушка играет на фортепиано и хочет поступить в театральный. Но, кажется, Алине придётся отложить свою мечту на потом, ведь она беременна от своего парня Гены. Ему 19 лет, он окончил 9 классов и трудится разнорабочим. Родителям Алины Гена не нравится, а смогут ли они принять его, узнав о ребёнке, смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/Gtbu0lHiM4MbTwFIWY9QJ7HWnxASsOjvnvkzdjA61750772658.webp@1200x672_10_9937fd21f236ca4647065882be12692988efc4f2.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 6 серия — Алина, Томская область",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/Gtbu0lHiM4MbTwFIWY9QJ7HWnxASsOjvnvkzdjA61750772658.webp@1200x672_10_9937fd21f236ca4647065882be12692988efc4f2.webp"
+   }
   },
   {
-   "headline": "7 серия — Валентина, Павловский Посад",
-   "text": "Валентине 16 лет, она живёт в Павловском Посаде. Папа девушки умер, мама получает пособие по инвалидности. У Вали есть 2 старших сестры и три племянника. Кстати, одна из сестёр родила ребёнка в 16 лет. И, кажется, Валю ждёт та же судьба… Не пропустите новый выпуск реалити «Мама в 16».",
+   "id": "mama-v-16-1898121",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/vHqnLZCiIbu6YcgLgT7iQQrGYatgQqcSTvgqxcri1750772652.webp@1200x672_10_afa20c8e66ca0bc84cd1f8c094c2ed96f00243b1.webp",
-   "stamp": "69 мин",
-   "titleFooter": "09.04.2025",
+   "titleHeader": "7 серия",
+   "title": "Валентина, Павловский Посад",
+   "titleFooter": "69 мин · 09.04.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 7 серия — Валентина, Павловский Посад",
-   "action": "video:https://media.u-tv.ru/videos/83914_EqJw6rQ1smuzgiyo/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_EqJw6rQ1smuzgiyo/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 7 серия — Валентина, Павловский Посад",
+    "info:text": "Валентине 16 лет, она живёт в Павловском Посаде. Папа девушки умер, мама получает пособие по инвалидности. У Вали есть 2 старших сестры и три племянника. Кстати, одна из сестёр родила ребёнка в 16 лет. И, кажется, Валю ждёт та же судьба… Не пропустите новый выпуск реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/vHqnLZCiIbu6YcgLgT7iQQrGYatgQqcSTvgqxcri1750772652.webp@1200x672_10_afa20c8e66ca0bc84cd1f8c094c2ed96f00243b1.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 7 серия — Валентина, Павловский Посад",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/vHqnLZCiIbu6YcgLgT7iQQrGYatgQqcSTvgqxcri1750772652.webp@1200x672_10_afa20c8e66ca0bc84cd1f8c094c2ed96f00243b1.webp"
+   }
   },
   {
-   "headline": "8 серия — Юлия, Москва",
-   "text": "Юле 16 лет, она живёт в Москве и окончила 9 классов. Родители Юли развелись, папа уехал в другой город, и за это девушка до сих пор винит свою маму. Влюбившись в 20-летнего Егора, Юля вскоре переехала к нему. Теперь девушка ждёт ребёнка – хотя Егор убеждал её, что бесплоден… Не пропустите новый выпуск реалити «Мама в 16».",
+   "id": "mama-v-16-1898152",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/hBGNgHnFElGQYicEf8edDjPAFL3gpJnALy1M9LuR1750772646.webp@1200x672_10_eabcb146b05945268c0ea61ff35d70174f7be1e1.webp",
-   "stamp": "78 мин",
-   "titleFooter": "16.04.2025",
+   "titleHeader": "8 серия",
+   "title": "Юлия, Москва",
+   "titleFooter": "78 мин · 16.04.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 8 серия — Юлия, Москва",
-   "action": "video:https://media.u-tv.ru/videos/83914_tnUwg54XK3h1tAsY/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_tnUwg54XK3h1tAsY/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 8 серия — Юлия, Москва",
+    "info:text": "Юле 16 лет, она живёт в Москве и окончила 9 классов. Родители Юли развелись, папа уехал в другой город, и за это девушка до сих пор винит свою маму. Влюбившись в 20-летнего Егора, Юля вскоре переехала к нему. Теперь девушка ждёт ребёнка – хотя Егор убеждал её, что бесплоден… Не пропустите новый выпуск реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/hBGNgHnFElGQYicEf8edDjPAFL3gpJnALy1M9LuR1750772646.webp@1200x672_10_eabcb146b05945268c0ea61ff35d70174f7be1e1.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 8 серия — Юлия, Москва",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/hBGNgHnFElGQYicEf8edDjPAFL3gpJnALy1M9LuR1750772646.webp@1200x672_10_eabcb146b05945268c0ea61ff35d70174f7be1e1.webp"
+   }
   },
   {
-   "headline": "9 серия — Алина, Симферополь",
-   "text": "Алина родилась в маленьком городе Вичуга, в школе ее буллили из-за веса. После 9 класса она уехала в Питер — с одной сумкой и огромной мечтой. Там она встретила его. Максиму 22, он из Симферополя. Она влюбилась, а потом — переезд, взрослая жизнь и... две полоски. Теперь мама — далеко, а будущий ребенок уже толкается внутри. Что будет дальше? Смотрите в новом выпуске реалити «Мама в 16».",
+   "id": "mama-v-16-1898177",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/6JwGXwWX2r0wQZO4Zw0PpJs07sRkgXQLcix9ULxz1750772639.webp@1200x672_10_e43c6486ba90bf2e50cfe0298ecde133fc8de99b.webp",
-   "stamp": "72 мин",
-   "titleFooter": "23.04.2025",
+   "titleHeader": "9 серия",
+   "title": "Алина, Симферополь",
+   "titleFooter": "72 мин · 23.04.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 9 серия — Алина, Симферополь",
-   "action": "video:https://media.u-tv.ru/videos/83914_Fo87IOYJEmxpbX8M/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_Fo87IOYJEmxpbX8M/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 9 серия — Алина, Симферополь",
+    "info:text": "Алина родилась в маленьком городе Вичуга, в школе ее буллили из-за веса. После 9 класса она уехала в Питер — с одной сумкой и огромной мечтой. Там она встретила его. Максиму 22, он из Симферополя. Она влюбилась, а потом — переезд, взрослая жизнь и... две полоски. Теперь мама — далеко, а будущий ребенок уже толкается внутри. Что будет дальше? Смотрите в новом выпуске реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/6JwGXwWX2r0wQZO4Zw0PpJs07sRkgXQLcix9ULxz1750772639.webp@1200x672_10_e43c6486ba90bf2e50cfe0298ecde133fc8de99b.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 9 серия — Алина, Симферополь",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/6JwGXwWX2r0wQZO4Zw0PpJs07sRkgXQLcix9ULxz1750772639.webp@1200x672_10_e43c6486ba90bf2e50cfe0298ecde133fc8de99b.webp"
+   }
   },
   {
-   "headline": "10 серия — Надежда, Курган",
-   "text": "Наде 17 лет, она живёт в Кургане. У девушки большая семья, она самая старшая из 4 детей. У Нади очень хорошие отношения с мамой – они общаются как подружки. Но как отреагирует мама девушки на новость о её ранней беременности от 20-летнего Ромы? Смотрите в реалити «Мама в 16».",
+   "id": "mama-v-16-1898237",
    "image": "https://img.u-tv.ru/u/storage/images/video/medium/cJXZvso8eRAG00NtT9hIVHjmlNBaC1dyLhpoBzcf1750772631.webp@1200x672_10_f7d367c4f6653deeeabd6a016d3bb9d5e2fb58fe.webp",
-   "stamp": "70 мин",
-   "titleFooter": "28.05.2025",
+   "titleHeader": "10 серия",
+   "title": "Надежда, Курган",
+   "titleFooter": "70 мин · 28.05.2025",
    "playerLabel": "Мама в 16 · 3 сезон, 10 серия — Надежда, Курган",
-   "action": "video:https://media.u-tv.ru/videos/83914_QZ98SHYolagG6DIa/master.m3u8"
+   "action": "video:https://media.u-tv.ru/videos/83914_QZ98SHYolagG6DIa/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Мама в 16 · 3 сезон, 10 серия — Надежда, Курган",
+    "info:text": "Наде 17 лет, она живёт в Кургане. У девушки большая семья, она самая старшая из 4 детей. У Нади очень хорошие отношения с мамой – они общаются как подружки. Но как отреагирует мама девушки на новость о её ранней беременности от 20-летнего Ромы? Смотрите в реалити «Мама в 16».",
+    "info:image": "https://img.u-tv.ru/u/storage/images/video/medium/cJXZvso8eRAG00NtT9hIVHjmlNBaC1dyLhpoBzcf1750772631.webp@1200x672_10_f7d367c4f6653deeeabd6a016d3bb9d5e2fb58fe.webp",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Мама в 16 · 3 сезон, 10 серия — Надежда, Курган",
+    "background": "https://img.u-tv.ru/u/storage/images/video/medium/cJXZvso8eRAG00NtT9hIVHjmlNBaC1dyLhpoBzcf1750772631.webp@1200x672_10_f7d367c4f6653deeeabd6a016d3bb9d5e2fb58fe.webp"
+   }
   }
  ]
 }
