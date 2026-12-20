@@ -16,6 +16,8 @@
   python3 scripts/build.py --base https://user.github.io/msx
 Без --base адрес берётся из переменной GITHUB_REPOSITORY (в GitHub Actions).
 """
+from catalog import build_catalogs
+
 import argparse
 import datetime
 import html
@@ -386,7 +388,7 @@ def main():
     images = Images(base, args.offline)
     today = datetime.date.today()
     latest = []
-    menu = []
+    menu = build_catalogs(ROOT, base, args.offline, fetch, read_json, write_json)
     home_back = None
     last_cat = None
     failures = 0

@@ -1,0 +1,23 @@
+{
+ "type": "pages",
+ "headline": "Фильмы",
+ "template": {
+  "type": "teaser",
+  "layout": "0,0,3,3",
+  "color": "msx-glass",
+  "imageFiller": "contain",
+  "round": true
+ },
+ "items": [
+  {
+   "title": "kinogo.online",
+   "titleFooter": "Открыть сайт",
+   "action": "link:https://kinogo.online/"
+  },
+  {
+   "title": "hdrezka.sh",
+   "titleFooter": "Открыть сайт",
+   "action": "link:https://hdrezka.sh/films/?filter=watching"
+  }
+ ]
+}

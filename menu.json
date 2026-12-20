@@ -3,6 +3,16 @@
  "background": "https://lmarenkov99.github.io/img/mama-v-16/1901480-b.jpg",
  "menu": [
   {
+   "icon": "movie",
+   "label": "Фильмы",
+   "data": "https://lmarenkov99.github.io/data/films.json"
+  },
+  {
+   "icon": "tv",
+   "label": "Сериалы",
+   "data": "https://lmarenkov99.github.io/data/series.json"
+  },
+  {
    "type": "separator",
    "label": "Шоу"
   },
