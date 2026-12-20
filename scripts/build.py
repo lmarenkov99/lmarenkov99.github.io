@@ -415,9 +415,6 @@ def main():
             last_cat = cat
         menu.append({"icon": show.get("icon", "tv"), "label": show["title"], "data": url})
 
-    if latest:
-        menu.insert(0, {"icon": "fiber-new", "label": "Новые серии",
-                        "data": build_latest(latest, base, images, today)})
     write_json(os.path.join(ROOT, "menu.json"), {
         "headline": cfg.get("title", "Media Station X"),
         "background": home_back,
