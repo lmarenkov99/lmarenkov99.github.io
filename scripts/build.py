@@ -24,6 +24,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -223,8 +224,17 @@ class Images:
     def _convert(url, t, b):
         import io
         from PIL import Image
+        import ssl
         req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=30) as r:
+        ctx = None
+        if urllib.parse.urlsplit(url).hostname == "img.u-tv.ru":
+            # у сервера картинок сертификат, которому не доверяют стандартные
+            # системы (и телевизоры); картинки публичные, поэтому проверку
+            # отключаем только для него и храним их у себя в JPEG
+            ctx = ssl.create_default_context()
+            ctx.check_hostname = False
+            ctx.verify_mode = ssl.CERT_NONE
+        with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
             im = Image.open(io.BytesIO(r.read())).convert("RGB")
         os.makedirs(os.path.dirname(t), exist_ok=True)
         for path, size, q in ((t, THUMB, 82), (b, BACK, 80)):
