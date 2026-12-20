@@ -63,6 +63,14 @@ class CatalogTest(unittest.TestCase):
                     self.assertTrue(card["action"].startswith("content:" + base))
                     detail = read_json(root + urlsplit(card["action"][8:]).path)
                     self.assertRegex(detail["items"][0]["action"], r"^link:https://example\.org/player\.html#[0-9]+$")
+                    watch, remote = detail["items"][:2]
+                    movie_id = urlsplit(watch["action"]).fragment
+                    self.assertEqual(remote["title"], "С пульта")
+                    self.assertEqual(remote["action"], "system:tizen:launch:org.tizen.browser")
+                    self.assertEqual(remote["data"], {
+                        "operation": "http://tizen.org/appcontrol/operation/view",
+                        "uri": f"{base}/player.html?tv={movie_id}",
+                    })
 
     def test_embed(self):
         for addr, expected in (("https://api.datavex.ws/embed/movie/95027","95027"),

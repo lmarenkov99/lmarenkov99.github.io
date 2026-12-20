@@ -15,6 +15,15 @@
    "playerLabel": "Человек с мешком (2026) · Смотреть"
   },
   {
+   "title": "С пульта",
+   "titleFooter": "Браузер Samsung · Стрелки и OK",
+   "action": "system:tizen:launch:org.tizen.browser",
+   "data": {
+    "operation": "http://tizen.org/appcontrol/operation/view",
+    "uri": "https://lmarenkov99.github.io/player.html?tv=95027"
+   }
+  },
+  {
    "type": "teaser",
    "layout": "0,0,12,2",
    "title": "Озвучки",

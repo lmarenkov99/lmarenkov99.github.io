@@ -151,6 +151,15 @@ def detail(root, base, slug, item, write):
     if re.fullmatch(r"[0-9]{1,10}", embed):
         hint = "Сезон, серия и озвучка в плеере" if slug == "series" else "Выбор озвучки в плеере"
         buttons.insert(0, button("Смотреть", f"link:{base}/player.html#{embed}", hint))
+        buttons.insert(1, {
+            "title": "С пульта",
+            "titleFooter": "Браузер Samsung · Стрелки и OK",
+            "action": "system:tizen:launch:org.tizen.browser",
+            "data": {
+                "operation": "http://tizen.org/appcontrol/operation/view",
+                "uri": f"{base}/player.html?tv={embed}",
+            },
+        })
         if item.get("voices"):
             buttons.append({"type": "teaser", "layout": "0,0,12,2", "title": "Озвучки",
                             "text": " · ".join(item["voices"])})

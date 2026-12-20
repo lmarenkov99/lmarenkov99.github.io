@@ -15,14 +15,9 @@ button:hover,button:focus,button.show{opacity:1}
 <script>
 (function(){
   var back=document.getElementById('back'), timer;
-  back.onclick=function(){
-    if(history.length>1) history.back();
-    else location.replace('https://msx.benzac.de/exit.html');
-  };
-  document.addEventListener('keydown',function(e){
-    if([8,27,461,10009].indexOf(e.keyCode)>=0){e.preventDefault();back.click();}
-  });
-  var id=location.hash.slice(1);
+  // Use a distinct URL for every title when Samsung Internet reuses a tab.
+  var tv=/^\?tv=([0-9]{1,10})$/.exec(location.search);
+  var id=tv ? tv[1] : location.hash.slice(1);
   if(!/^[0-9]{1,10}$/.test(id)){
     document.getElementById('status').textContent='Видео недоступно';
     return;
@@ -33,8 +28,23 @@ button:hover,button:focus,button.show{opacity:1}
   frame.setAttribute('allowfullscreen','');
   frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation');
   frame.src='https://api.datavex.ws/embed/movie/'+id;
-  frame.onload=function(){frame.focus();};
+  frame.onload=function(){
+    document.getElementById('status').style.display='none';
+    if(!tv) frame.focus();
+  };
   document.body.insertBefore(frame,back);
+  if(tv){
+    // Let Samsung Internet manage its pointer and Back key.
+    back.style.display='none';
+    return;
+  }
+  back.onclick=function(){
+    if(history.length>1) history.back();
+    else location.replace('https://msx.benzac.de/exit.html');
+  };
+  document.addEventListener('keydown',function(e){
+    if([8,27,461,10009].indexOf(e.keyCode)>=0){e.preventDefault();back.click();}
+  });
   function reveal(){
     back.className='show';
     clearTimeout(timer);
