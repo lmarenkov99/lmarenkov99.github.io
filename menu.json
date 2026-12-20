@@ -1,0 +1,14 @@
+{
+ "headline": "Домашний кинотеатр",
+ "menu": [
+  {
+   "type": "separator",
+   "label": "Шоу"
+  },
+  {
+   "icon": "child-care",
+   "label": "Мама в 16",
+   "data": "https://lmarenkov99.github.io/msx/data/mama-v-16/index.json"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Домашний кинотеатр",
+  "shows": [
+    {
+      "slug": "mama-v-16",
+      "title": "Мама в 16",
+      "source": "u-tv",
+      "url": "https://www.u-tv.ru/shows/mama-v-16/",
+      "category": "Шоу",
+      "icon": "child-care"
+    }
+  ]
+}

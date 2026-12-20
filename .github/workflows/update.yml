@@ -1,0 +1,41 @@
+name: Обновить серии
+
+on:
+  schedule:
+    - cron: "23 5 * * *"   # каждый день в 07:23 по Таллину (зимнее время)
+  workflow_dispatch:        # кнопка «Run workflow» для ручного запуска
+  push:
+    branches: [main]
+    paths:
+      - "shows.json"
+      - "scripts/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Собрать меню
+        run: python3 scripts/build.py
+      - name: Сохранить изменения
+        run: |
+          git config user.name "msx-bot"
+          git config user.email "msx-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Изменений нет"
+          else
+            git commit -m "Обновление серий $(date -u +%F)"
+            git push
+          fi
