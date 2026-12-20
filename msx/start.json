@@ -1,0 +1,5 @@
+{
+ "name": "Домашний кинотеатр",
+ "version": "1.0.0",
+ "parameter": "menu:https://lmarenkov99.github.io/menu.json"
+}

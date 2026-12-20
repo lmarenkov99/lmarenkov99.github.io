@@ -282,11 +282,14 @@ def main():
         "headline": cfg.get("title", "Media Station X"),
         "menu": menu,
     })
-    write_json(os.path.join(ROOT, "start.json"), {
+    start = {
         "name": cfg.get("title", "Media Station X"),
         "version": "1.0.0",
         "parameter": f"menu:{base}/menu.json",
-    })
+    }
+    write_json(os.path.join(ROOT, "start.json"), start)
+    # MSX по короткому адресу «host» ищет файл host/msx/start.json
+    write_json(os.path.join(ROOT, "msx", "start.json"), start)
     print(f"готово: {base}")
     if failures and failures == len(cfg["shows"]):
         print("  (все сайты недоступны — опубликованы последние сохранённые данные)",
