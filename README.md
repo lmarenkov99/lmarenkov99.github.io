@@ -41,13 +41,13 @@ Source: **Deploy from a branch**, Branch: **main**, папка **/ (root)** → 
 Если запуск упал с ошибкой доступа: **Settings → Actions → General →
 Workflow permissions → Read and write permissions** → Save, и запустите ещё раз.
 
-Проверка: адрес `https://ВАШ_ЛОГИН.github.io/msx/start.json` должен открываться в браузере.
+Проверка: адрес `https://lmarenkov99.github.io/start.json` должен открываться в браузере.
 
 ### 4. Телевизор
 
 1. Установите **Media Station X** из магазина приложений Samsung.
 2. В MSX откройте **Settings → Start Parameter → Setup**.
-3. Введите `ВАШ_ЛОГИН.github.io/msx` и подтвердите.
+3. Введите `lmarenkov99.github.io` и подтвердите.
 4. В меню появится «Мама в 16» → сезон → серия.
 
 ---
