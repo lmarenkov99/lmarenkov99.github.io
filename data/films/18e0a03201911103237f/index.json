@@ -1,0 +1,24 @@
+{
+ "type": "pages",
+ "headline": "Сердце зверя (2026)",
+ "template": {
+  "type": "default",
+  "layout": "0,0,4,2",
+  "color": "msx-glass",
+  "round": true
+ },
+ "items": [
+  {
+   "title": "Смотреть",
+   "titleFooter": "Выбор озвучки в плеере",
+   "action": "link:https://lmarenkov99.github.io/player.html#91271",
+   "playerLabel": "Сердце зверя (2026) · Смотреть"
+  },
+  {
+   "type": "teaser",
+   "layout": "0,0,12,2",
+   "title": "Озвучки",
+   "text": "Студия Продубляж · WinMedia · HDrezka Studio (Дубл.) · TVShows · HDRezka Studio · LostFilm · М. Яроцкий · LeDoyen (укр) · Eng.Original"
+  }
+ ]
+}

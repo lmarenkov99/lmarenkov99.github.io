@@ -26,6 +26,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -44,6 +45,11 @@ def fetch(url, tries=3):
                 "User-Agent": UA, "Accept-Language": "ru-RU,ru;q=0.9"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 404, 429):
+                raise
+            last = e
+            time.sleep(2 * (i + 1))
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(2 * (i + 1))

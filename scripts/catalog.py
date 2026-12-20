@@ -1,5 +1,6 @@
 """Каталоги MSX с независимым кешем для каждого сайта и раздела."""
 import os
+from media import Metadata, detail
 import re
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
@@ -68,7 +69,7 @@ def cards(links, source, section):
         title = info.get("alt") or " ".join(info.get("text", [])) or info.get("hint")
         if not title:
             continue
-        item = {"title": title, "titleFooter": source, "action": "link:" + url}
+        item = {"title": title, "titleFooter": source, "url": url}
         if info.get("image"):
             item["image"] = info["image"]
         result.append(item)
@@ -78,13 +79,15 @@ def cards(links, source, section):
 def build_catalogs(root, base, offline, fetch, read, write):
     menu = []
     home = None
+    samples = read(os.path.join(os.path.dirname(__file__), "kinogo.json"), [])
+    blocked = set()
     for slug, title, icon, section, category in SECTIONS:
         items = []
         for source, url in (("kinogo.online", KINO),
                             ("hdrezka.sh", f"https://hdrezka.sh/{section}/?filter=watching")):
             path = os.path.join(root, "cache", f"{slug}-{source}.json")
             cached = read(path, {})
-            if not offline:
+            if not offline and source not in blocked:
                 try:
                     if source == "kinogo.online":
                         if home is None:
@@ -98,13 +101,43 @@ def build_catalogs(root, base, offline, fetch, read, write):
                     entries = cards(parse(fetch, url, source), source, section)
                     if not entries:
                         raise ValueError("карточки не найдены")
+                    old = {i.get("url"): i for i in cached.get("items", [])}
+                    for entry in entries:
+                        parser = Metadata(entry["url"], slug == "series")
+                        try:
+                            parser.feed(fetch(entry["url"]))
+                            parser.close()
+                            entry.update(parser.result)
+                        except (RuntimeError, ValueError, OSError) as exc:
+                            if getattr(exc, "code", None) == 403:
+                                raise
+                            print(f"  ! {entry['title']}: {exc}")
+                            entry.update(old.get(entry["url"], {}))
                     cached = {"url": url, "items": entries}
                     write(path, cached)
                 except (RuntimeError, ValueError, OSError) as exc:
+                    if getattr(exc, "code", None) == 403:
+                        blocked.add(source)
                     print(f"  ! {title}, {source}: {exc}")
-            items.extend(cached.get("items", []))
-            items.append({"title": source, "titleFooter": "Открыть сайт",
-                          "action": "link:" + (cached.get("url") or url or KINO)})
+            entries_out = {}
+            if source == "kinogo.online":
+                for name, key, poster, player, voices in samples:
+                    if key.startswith("serialy/") != (slug == "series"):
+                        continue
+                    target = KINO + key + ".html"
+                    entries_out[target] = dict(title=name, url=target, titleFooter=source,
+                        image=KINO + "uploads/mini/fullstory/" + poster + ".webp",
+                        embed=player, voices=voices)
+            for entry in cached.get("items", []):
+                if "url" not in entry:
+                    entry["url"] = entry.pop("action").split(":", 1)[1]
+                if entry.get("tracks") or entry.get("embed") or entry.get("trailer") or entry["url"] in entries_out:
+                    entries_out.setdefault(entry["url"], {}).update(entry)
+            for entry in entries_out.values():
+                items.append(detail(root, base, slug, entry, write))
+        if not items:
+            items.append({"title": "Каталог пока недоступен",
+                          "titleFooter": "Нет данных от Kinogo и HDRezka", "layout": "0,0,12,2"})
         write(os.path.join(root, "data", slug + ".json"), {
             "type": "pages", "headline": title,
             "template": {"type": "teaser", "layout": "0,0,3,3", "color": "msx-glass",

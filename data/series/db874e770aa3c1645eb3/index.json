@@ -1,0 +1,24 @@
+{
+ "type": "pages",
+ "headline": "История его служанки (1-2 сезон)",
+ "template": {
+  "type": "default",
+  "layout": "0,0,4,2",
+  "color": "msx-glass",
+  "round": true
+ },
+ "items": [
+  {
+   "title": "Смотреть",
+   "titleFooter": "Сезон, серия и озвучка в плеере",
+   "action": "link:https://lmarenkov99.github.io/player.html#90933",
+   "playerLabel": "История его служанки (1-2 сезон) · Смотреть"
+  },
+  {
+   "type": "teaser",
+   "layout": "0,0,12,2",
+   "title": "Озвучки",
+   "text": "Рус. Оригинальный"
+  }
+ ]
+}
