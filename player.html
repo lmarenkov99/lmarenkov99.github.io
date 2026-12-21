@@ -1,57 +1,27 @@
 <!doctype html>
 <html lang="ru">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Домашний кинотеатр</title>
-<style>
-body{margin:0;background:#000;color:white;font:2vw sans-serif;text-align:center}
-iframe{position:fixed;inset:0;top:0;left:0;width:100%;height:100%;border:0}
-p{margin-top:42vh}
-button{position:fixed;top:1em;right:1em;border:0;border-radius:.5em;color:#fff;background:#151515cf;padding:.6em 1em;font:inherit;opacity:0}
-button:hover,button:focus,button.show{opacity:1}
-</style>
-<p id="status">Загрузка плеера…</p>
-<button id="back" class="show">‹ Назад</button>
-<script>
-(function(){
-  var back=document.getElementById('back'), timer;
-  // Use a distinct URL for every title when Samsung Internet reuses a tab.
-  var tv=/^\?tv=([0-9]{1,10})$/.exec(location.search);
-  var id=tv ? tv[1] : location.hash.slice(1);
-  if(!/^[0-9]{1,10}$/.test(id)){
-    document.getElementById('status').textContent='Видео недоступно';
-    return;
-  }
-  var frame=document.createElement('iframe');
-  frame.title='Видео';
-  frame.allow='autoplay; fullscreen; picture-in-picture';
-  frame.setAttribute('allowfullscreen','');
-  frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation');
-  frame.src='https://api.datavex.ws/embed/movie/'+id;
-  frame.onload=function(){
-    document.getElementById('status').style.display='none';
-    if(!tv) frame.focus();
-  };
-  document.body.insertBefore(frame,back);
-  if(tv){
-    // Let Samsung Internet manage its pointer and Back key.
-    back.style.display='none';
-    return;
-  }
-  back.onclick=function(){
-    if(history.length>1) history.back();
-    else location.replace('https://msx.benzac.de/exit.html');
-  };
-  document.addEventListener('keydown',function(e){
-    if([8,27,461,10009].indexOf(e.keyCode)>=0){e.preventDefault();back.click();}
-  });
-  function reveal(){
-    back.className='show';
-    clearTimeout(timer);
-    timer=setTimeout(function(){back.className='';},3500);
-  }
-  document.addEventListener('mousemove',reveal);
-  reveal();
-})();
-</script>
+<link rel="stylesheet" href="screen.css?v=3">
+</head>
+<body>
+<video id="film" playsinline preload="auto"></video>
+<main id="panel">
+  <img id="cover" alt="">
+  <div id="details">
+    <div id="kind">ДОМАШНИЙ КИНОТЕАТР</div>
+    <h1 id="title">Загрузка…</h1>
+    <div id="time"><span id="current"></span><div id="rail"><i id="progress"></i></div><span id="duration"></span></div>
+    <div id="actions"></div>
+    <div id="hint">Стрелки для выбора　 OK для подтверждения</div>
+  </div>
+</main>
+<div id="notice" role="status"></div>
+<aside id="picker" hidden><div id="sheet"><h2 id="category"></h2><div id="options"></div></div></aside>
+<script src="vendor/dash.js/dash.all.min.js"></script>
+<script src="vendor/hls.js/hls.min.js"></script>
+<script src="remote.js?v=3"></script>
+</body>
 </html>

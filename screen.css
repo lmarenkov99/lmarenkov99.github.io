@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;background:#05080d;color:#fff;font:1.55vw Arial,sans-serif;overflow:hidden}
+video,main,aside{position:fixed;left:0;top:0;width:100%;height:100%}
+video{background:#000;object-fit:contain}
+main{background:radial-gradient(ellipse at 18% 44%,#233447,#0d1622 50%,#080d14 95%);display:flex;align-items:center;padding:4vh 8vw}
+#cover{width:26vw;height:39vw;object-fit:cover;border-radius:1vw;background:#19222d;box-shadow:0 1vw 4vw #0007;margin-right:6vw}
+#details{flex:1;min-width:0}
+#kind{font-weight:bold;font-size:1.2vw;letter-spacing:.16em;color:#6cddcc}
+h1{font-size:3.3vw;line-height:1.09;letter-spacing:-.03em;margin:1.3vw 0 2.2vw}
+button{color:#fff;font:inherit;border:0;border-radius:.65vw;text-align:left;background:#263444;cursor:pointer;outline:none}
+#actions button{height:4.15vw;display:flex;width:100%;align-items:center;justify-content:space-between;margin:.65vw 0;padding:0 1.4vw}
+button strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%}
+button b{font-size:1.7vw}button:disabled{opacity:.55}
+button.sel{background:#82efdb;color:#061b1c;box-shadow:0 0 0 .17vw white}
+#hint{font-size:1.26vw;color:#b9c9d6;margin-top:1.5vw;line-height:1.4}
+#time{display:none;align-items:center;font-size:1.3vw;margin:1.2vw 0}
+#rail{height:.42vw;background:#ffffff4d;flex:1;margin:0 1vw}
+#progress{height:100%;display:block;background:#82efdb;width:0}
+main.playing{background:linear-gradient(transparent 27%,rgba(0,0,0,.92) 80%);padding:4vw 5vw;align-items:flex-end}
+.playing #cover,.playing #kind{display:none}
+.playing #time,.playing #actions{display:flex}
+.playing h1{font-size:2.2vw;margin:0}
+.playing #actions button{flex:1;min-width:0;margin-right:.65vw;display:block;padding:0 .9vw;font-size:1.25vw;height:4.9vw}
+.playing button strong{display:block;max-width:100%;font-size:1.35vw;margin-top:.25vw}
+.playing #hint{margin:.65vw 0 0}
+aside{background:rgba(0,0,0,.56);display:flex;justify-content:flex-end}
+#sheet{padding:5vh 3vw;background:#101b28;width:37vw}
+h2{font-size:2.25vw;margin:0 0 2vw}
+#options{max-height:76vh;overflow:hidden;padding:.25vw}
+#options button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:1vw 1.3vw;margin-bottom:.6vw;min-height:4vw}
+#notice{position:fixed;top:5vh;left:50%;transform:translateX(-50%);padding:.9vw 1.4vw;border-radius:.65vw;background:#121e2e;max-width:86vw}
+#notice:empty,[hidden]{display:none!important}

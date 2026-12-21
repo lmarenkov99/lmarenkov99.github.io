@@ -140,7 +140,7 @@ def build_catalogs(root, base, offline, fetch, read, write):
                           "titleFooter": "Нет данных от Kinogo и HDRezka", "layout": "0,0,12,2"})
         write(os.path.join(root, "data", slug + ".json"), {
             "type": "pages", "headline": title,
-            "template": {"type": "teaser", "layout": "0,0,3,3", "color": "msx-glass",
+            "template": {"type": "teaser", "layout": "0,0,2,3", "color": "msx-glass",
                          "imageFiller": "contain", "round": True},
             "items": items,
         })

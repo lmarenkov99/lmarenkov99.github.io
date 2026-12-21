@@ -11,23 +11,8 @@
   {
    "title": "Смотреть",
    "titleFooter": "Сезон, серия и озвучка в плеере",
-   "action": "link:https://lmarenkov99.github.io/player.html#94190",
+   "action": "link:https://lmarenkov99.github.io/player.html?v=3#94190",
    "playerLabel": "Айда! (1 сезон) · Смотреть"
-  },
-  {
-   "title": "С пульта",
-   "titleFooter": "Браузер Samsung · Стрелки и OK",
-   "action": "system:tizen:launch:org.tizen.browser",
-   "data": {
-    "operation": "http://tizen.org/appcontrol/operation/view",
-    "uri": "https://lmarenkov99.github.io/player.html?tv=94190"
-   }
-  },
-  {
-   "type": "teaser",
-   "layout": "0,0,12,2",
-   "title": "Озвучки",
-   "text": "Рус. Оригинальный"
   }
  ]
 }

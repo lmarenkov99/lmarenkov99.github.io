@@ -150,19 +150,7 @@ def detail(root, base, slug, item, write):
     embed = item.get("embed", "")
     if re.fullmatch(r"[0-9]{1,10}", embed):
         hint = "Сезон, серия и озвучка в плеере" if slug == "series" else "Выбор озвучки в плеере"
-        buttons.insert(0, button("Смотреть", f"link:{base}/player.html#{embed}", hint))
-        buttons.insert(1, {
-            "title": "С пульта",
-            "titleFooter": "Браузер Samsung · Стрелки и OK",
-            "action": "system:tizen:launch:org.tizen.browser",
-            "data": {
-                "operation": "http://tizen.org/appcontrol/operation/view",
-                "uri": f"{base}/player.html?tv={embed}",
-            },
-        })
-        if item.get("voices"):
-            buttons.append({"type": "teaser", "layout": "0,0,12,2", "title": "Озвучки",
-                            "text": " · ".join(item["voices"])})
+        buttons.insert(0, button("Смотреть", f"link:{base}/player.html?v=3#{embed}", hint))
     elif not seasons:
         buttons.append({"title": "Видео недоступно", "titleFooter": "Источник не предоставил поток"})
     if item.get("description"):
@@ -170,4 +158,6 @@ def detail(root, base, slug, item, write):
                            "text": item["description"][:320], "image": item.get("image", "")})
     card = {k: item[k] for k in ("title", "titleFooter", "image") if k in item}
     card["action"] = page("index", title, buttons)
+    if item.get("embed") and len(buttons) == 1 and buttons[0].get("action", "").startswith("link:"):
+        card["action"] = buttons[0]["action"]
     return card
