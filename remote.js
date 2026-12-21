@@ -262,7 +262,7 @@ function init(){
     seasons=[{season:season?season[1]:null,episodes:episodes}];ei=selected;load();
   });
   if(!filmId)return fail('Не указан фильм');
-  request('data/players/'+filmId.slice(-2)+'.json',function(text){
+  request('data/players/'+filmId.slice(-2)+'.json?v='+Math.floor(Date.now()/600000),function(text){
     var row;
     try{row=JSON.parse(text)[filmId];}catch(e){return fail('Не удалось загрузить каталог');}
     if(row){

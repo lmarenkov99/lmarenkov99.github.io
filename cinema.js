@@ -10,6 +10,8 @@ clock();setInterval(clock,10000);
 
 var tabs=document.querySelectorAll('nav button'),cards=el('cards'),cache={};
 var input=el('query'),results=[],searchReady=false;
+// Keep repeat navigation fast, but refresh lists when a running TV revisits a section.
+var catalogStamp=Date.now();
 var roots=['data/films.json','data/series.json','menu.json'];
 var genres={'95027':'Комедия','91271':'Драма','88781':'Спорт','88784':'Биография'};
 var counts={'94190':'1 сезон · 8 серий','94407':'1 сезон · 7 серий','90933':'2 сезона · 54 серии'};
@@ -24,9 +26,12 @@ function remember(){
 }
 function get(path,done){
   var id=++requestId;
+  if(Date.now()-catalogStamp>=600000){
+    cache={};catalogStamp=Date.now();
+  }
   if(cache[path])return done(cache[path]);
   var req=new XMLHttpRequest();
-  req.open('GET',path);req.timeout=12000;
+  req.open('GET',path+'?catalog='+catalogStamp);req.timeout=12000;
   req.onload=function(){
     if(id!==requestId)return;
     if(req.status===200){
