@@ -1,8 +1,8 @@
-name: Обновить серии
+name: Обновить каталог и серии
 
 on:
   schedule:
-    - cron: "23 5 * * *"   # каждый день в 07:23 по Таллину (зимнее время)
+    - cron: "23 1,7,13,19 * * *"
   workflow_dispatch:        # кнопка «Run workflow» для ручного запуска
   push:
     branches: [main]
@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: update
@@ -21,23 +22,30 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Установить Pillow
-        run: pip install --quiet pillow
+      - name: Установить зависимости
+        run: pip install --quiet pillow playwright
       - name: Собрать меню
-        run: python3 scripts/build.py
+        run: |
+          python3 -B scripts/test_media.py
+          node scripts/test_remote.js
+          python3 -Bu scripts/build.py --browser
       - name: Сохранить изменения
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "msx-bot"
           git config user.email "msx-bot@users.noreply.github.com"
-          git add -A
+          git add cache data img menu.json start.json msx/start.json
           if git diff --cached --quiet; then
             echo "Изменений нет"
           else
-            git commit -m "Обновление серий $(date -u +%F)"
+            git commit -m "Обновление каталога $(date -u +%F)"
             git push
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
           fi

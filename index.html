@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Кинотеатр</title>
-<link rel="stylesheet" href="theme.css?v=4">
-<link rel="stylesheet" href="cinema.css?v=4">
+<link rel="stylesheet" href="theme.css?v=5">
+<link rel="stylesheet" href="cinema.css?v=5">
 </head>
 <body>
 <header>
@@ -14,10 +14,12 @@
     <button class="active"><svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="9.5"/><path d="M11 21.5H23"/><g fill="currentColor" stroke="none"><circle cx="11" cy="7" r="2.1"/><circle cx="11" cy="17" r="2.1"/><circle cx="6" cy="12" r="2.1"/><circle cx="16" cy="12" r="2.1"/></g></svg>Фильмы</button>
     <button><svg viewBox="0 0 24 24"><rect x="1.5" y="4" width="21" height="14.5" rx="2.2"/><path d="M8 21.5h8"/></svg>Сериалы</button>
     <button><svg viewBox="0 0 24 24"><rect x="8" y="1.5" width="8" height="13" rx="4"/><path d="M4.5 10.5a7.5 7.5 0 0 0 15 0M12 18v4M9 22h6"/></svg>Шоу</button>
+    <button aria-label="Поиск"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></svg>Поиск</button>
   </nav>
   <time id="clock"></time>
 </header>
 <main>
+  <input id="query" type="search" autocomplete="off" placeholder="Название фильма или сериала" aria-label="Название фильма или сериала" hidden>
   <h1 id="heading"></h1>
   <div id="cards" role="group" aria-label="Каталог"></div>
   <div id="status" role="status">Загрузка…</div>
@@ -26,8 +28,12 @@
   <button id="back"><kbd><svg viewBox="0 0 24 24"><path d="M8 4 2.5 9.5 8 15M3 9.5h12a6 6 0 0 1 0 12h-2"/></svg></kbd>Назад</button>
   <button id="menu"><kbd><svg viewBox="0 0 24 24"><path d="M4 13 12 5l8 8M12 5v15"/></svg></kbd>Разделы</button>
   <button id="confirm"><kbd>OK</kbd><span id="verb">Открыть</span></button>
-  <div id="position" aria-live="polite"></div>
+  <div id="pages">
+    <button id="prev" aria-label="Предыдущая страница"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div id="position" aria-live="polite"></div>
+    <button id="next" aria-label="Следующая страница"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
 </footer>
-<script src="cinema.js?v=4"></script>
+<script src="cinema.js?v=5"></script>
 </body>
 </html>

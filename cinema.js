@@ -9,6 +9,7 @@ function clock(){
 clock();setInterval(clock,10000);
 
 var tabs=document.querySelectorAll('nav button'),cards=el('cards'),cache={};
+var input=el('query'),results=[],searchReady=false;
 var roots=['data/films.json','data/series.json','menu.json'];
 var genres={'95027':'Комедия','91271':'Драма','88781':'Спорт','88784':'Биография'};
 var counts={'94190':'1 сезон · 8 серий','94407':'1 сезон · 7 серий','90933':'2 сезона · 54 серии'};
@@ -46,7 +47,15 @@ function highlight(){
     var sel=i===index&&!atMenu;
     cards.children[i].className=sel?'card selected':'card';
     cards.children[i].tabIndex=sel?0:-1;
+    if(sel){
+      var name=cards.children[i].querySelector('.name'),text=name.firstChild;
+      var extra=text.scrollWidth-name.clientWidth;
+      text.style.setProperty('--shift',-extra+'px');
+      text.className=extra>2?'caption scroll':'caption';
+    }
   }
+  el('prev').disabled=view().index<size();
+  el('next').disabled=page+size()>=items.length;
   el('position').innerHTML=items.length?'<strong>'+pad(view().index+1)+'</strong> / '+pad(items.length):'';
   el('verb').textContent=atMenu?'Выбрать':items.length||el('status').textContent==='Загрузка…'?'Открыть':'Повторить';
 }
@@ -58,7 +67,7 @@ function caption(item){
   var id=(/#(\d+)$/.exec(item.action)||[])[1];
   var match=/\s*\(([^()]+)\)$/.exec(title);
   return [match?title.slice(0,match.index):title,
-    counts[id]||[match&&match[1],genres[id]].filter(Boolean).join(' · ')];
+    counts[id]||[match&&match[1].replace(/^(\d+)-(\d+) сезон$/,'Сезоны $1–$2'),genres[id]].filter(Boolean).join(' · ')];
 }
 function part(parent,cls,text){
   var node=document.createElement('span');node.className=cls;node.textContent=text;
@@ -71,14 +80,14 @@ function card(item,index){
     img.alt='';img.onerror=function(){art.removeChild(img);};
     img.src=local(url,'img')||url;art.appendChild(img);
   }
-  part(b,'name',label[0]);part(b,'meta',label[1]);
+  var name=part(b,'name','');part(name,'caption',label[0]);part(b,'meta',label[1]);
   b.onmousemove=function(){if(atMenu||index!==view().index){atMenu=false;move(index);}};
   b.onclick=function(){atMenu=false;move(index);open();};
   cards.appendChild(b);
 }
 function move(index){
   view().index=Math.max(0,Math.min(index,items.length-1));
-  if(stack.length===1)saved[tab]=view().index;
+  if(stack.length===1 && tab<3)saved[tab]=view().index;
   var start=Math.floor(view().index/size())*size();
   if(page!==start){
     page=start;cards.textContent='';
@@ -89,6 +98,19 @@ function move(index){
 function load(){
   items=[];page=-1;cards.textContent='';el('heading').textContent='';
   el('status').textContent='Загрузка…';highlight();
+  input.hidden=tab!==3||stack.length>1;
+  if(!input.hidden){
+    wide=false;document.body.className='search';
+    input.value=view().query||'';
+    searchReady=false;
+    get(roots[0],function(films){
+      get(roots[1],function(series){
+        results=[].concat(films&&films.items||[],series&&series.items||[]).filter(function(row){return row.action;});
+        searchReady=true;filter(view().index);
+      });
+    });
+    return;
+  }
   get(view().path,function(data){
     if(data && data.menu){
       var shows=data.menu.filter(function(row){return /\/index\.json$/.test(row.data);});
@@ -105,12 +127,25 @@ function load(){
     move(view().index);
   });
 }
+function normalize(text){return text.toLowerCase().replace(/ё/g,'е').trim();}
+function filter(index){
+  view().query=input.value;
+  if(!searchReady)return;
+  var q=normalize(input.value);
+  items=q?results.filter(function(item){return normalize(item.title).indexOf(q)!==-1;}):results;
+  el('status').textContent=items.length?'':results.length?'Ничего не найдено':'Каталог недоступен';
+  page=-1;move(index);
+}
+input.oninput=function(){filter(0);};
+input.onfocus=function(){atMenu=false;highlight();};
 function section(n,menu){
   tab=(n+tabs.length)%tabs.length;atMenu=menu;
-  stack=[{path:roots[tab],index:saved[tab]}];load();
+  stack=[{path:roots[tab],index:saved[tab]||0}];load();
+  if(tab===3 && !atMenu)input.focus();
 }
 function open(){
-  if(atMenu){atMenu=false;highlight();return;}
+  if(atMenu){atMenu=false;if(!input.hidden)input.focus();highlight();return;}
+  if(!items.length && !input.hidden)return input.focus();
   if(!items.length){if(el('status').textContent!=='Загрузка…')load();return;}
   var item=items[view().index],action=item.action;
   if(action.indexOf('content:')===0){
@@ -121,7 +156,7 @@ function open(){
   var film=/^link:https?:\/\/[^#]+\/player\.html(?:\?v=\d+)?#(\d+)$/.exec(action);
   if(!film && action.indexOf('video:')!==0)return;
   remember();
-  location.href='player.html?v=4&catalog=1#'+(film?film[1]:view().path+'/'+view().index);
+  location.href='player.html?v=5&catalog=1#'+(film?film[1]:view().path+'/'+view().index);
 }
 function menu(){
   if(stack.length>1)section(tab,true);
@@ -144,6 +179,7 @@ function key(code){
   }
   var i=view().index,cols=window.innerWidth<=window.innerHeight?2:wide?3:4;
   if(code===38){
+    if(!input.hidden && i<cols)return input.focus();
     if(i<cols)return stack.length>1?back():menu();
     move(i-cols);
   }
@@ -155,11 +191,32 @@ function key(code){
 var keys={Enter:13,ArrowLeft:37,ArrowRight:39,ArrowUp:38,ArrowDown:40,Escape:27,Backspace:8,GoBack:10009};
 document.addEventListener('keydown',function(e){
   var code=e.keyCode||keys[e.key];
+  if(e.target===input){
+    if([13,38,40,27,461,10009].indexOf(code)<0)return;
+    e.preventDefault();e.stopPropagation();input.blur();
+    if(code!==13 && code!==40)menu();
+    else if(!items.length)input.focus();
+    return;
+  }
+  if([33,34,427,428].indexOf(code)>=0){
+    e.preventDefault();turn(code===33||code===427?-1:1);return;
+  }
   if([8,27,461,10009,13,37,38,39,40,415].indexOf(code)<0)return;
   e.preventDefault();e.stopPropagation();
   if(!e.repeat||code===37||code===39||code===38||code===40)key(code);
 },true);
 Array.prototype.forEach.call(tabs,function(button,i){button.onclick=function(){section(i,false);};});
+function turn(delta){
+  if(page<0||page+delta*size()<0||page+delta*size()>=items.length)return;
+  input.blur();atMenu=false;move(page+delta*size());
+}
+el('prev').onclick=function(){turn(-1);};
+el('next').onclick=function(){turn(1);};
+var wheelTime=0;
+document.addEventListener('wheel',function(e){
+  if(!e.deltaY||Date.now()-wheelTime<300)return;
+  wheelTime=Date.now();turn(e.deltaY>0?1:-1);
+});
 el('back').onclick=back;el('menu').onclick=menu;el('confirm').onclick=open;
 function restore(){
   var state;

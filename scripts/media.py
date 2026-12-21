@@ -37,8 +37,8 @@ class Metadata(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == "iframe" and urlsplit(self.url).hostname in ("kinogo.online", "www.kinogo.online"):
-            match = re.fullmatch(r"https://api\.datavex\.ws/embed/movie/(\d{1,10})", a.get("src") or "")
+        if tag in ("li", "iframe") and urlsplit(self.url).hostname in ("kinogo.online", "www.kinogo.online"):
+            match = re.fullmatch(r"https://api\.datavex\.ws/embed/movie/(\d{1,10})", a.get("data-src") or a.get("src") or "")
             if match:
                 self.result["embed"] = match[1]
         if tag == "script" and a.get("type") == "application/ld+json":
@@ -157,7 +157,8 @@ def detail(root, base, slug, item, write):
         buttons.insert(0, {"type": "teaser", "layout": "0,0,12,2", "title": title,
                            "text": item["description"][:320], "image": item.get("image", "")})
     card = {k: item[k] for k in ("title", "titleFooter", "image") if k in item}
-    card["action"] = page("index", title, buttons)
     if item.get("embed") and len(buttons) == 1 and buttons[0].get("action", "").startswith("link:"):
         card["action"] = buttons[0]["action"]
+    else:
+        card["action"] = page("index", title, buttons)
     return card

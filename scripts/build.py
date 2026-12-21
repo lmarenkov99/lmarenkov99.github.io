@@ -378,6 +378,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", help="адрес сайта, напр. https://user.github.io/msx")
     ap.add_argument("--offline", action="store_true", help="не ходить на сайты")
+    ap.add_argument("--browser", action="store_true", help="прочитать каталог в Chromium")
     args = ap.parse_args()
 
     base = args.base
@@ -394,8 +395,13 @@ def main():
     images = Images(base, args.offline)
     today = datetime.date.today()
     latest = []
-    menu = build_catalogs(ROOT, base, args.offline, fetch, read_json, write_json)
-    launch = f"link:{base}/index.html?msx=1&v=4"
+    if args.browser and not args.offline:
+        from browser_catalog import CatalogBrowser
+        with CatalogBrowser(fetch) as browser:
+            menu = build_catalogs(ROOT, base, False, browser, read_json, write_json, seconds=160)
+    else:
+        menu = build_catalogs(ROOT, base, args.offline, fetch, read_json, write_json)
+    launch = f"link:{base}/index.html?msx=1&v=5"
     last_cat = None
     failures = 0
     for show in cfg["shows"]:

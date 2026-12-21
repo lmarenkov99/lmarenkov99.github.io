@@ -1,7 +1,7 @@
 {
  "headline": "Домашний кинотеатр",
  "background": "https://lmarenkov99.github.io/img/aurora.jpg",
- "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=4",
+ "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=5",
  "menu": [
   {
    "icon": "home",
@@ -14,7 +14,7 @@
       "layout": "3,2,6,1",
       "icon": "play-arrow",
       "label": "Открыть кинотеатр",
-      "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=4",
+      "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=5",
       "round": true
      }
     ]

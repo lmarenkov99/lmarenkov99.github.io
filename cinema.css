@@ -59,3 +59,25 @@ kbd svg{width:1.45vw}
   footer button:hover,nav button:not(.selected):hover{color:#49f4ce}
 }
 @media(prefers-reduced-motion:reduce){.art{transition:none}}
+nav{left:54%}
+nav button{margin:0 .6vw}
+#pages{display:flex;align-items:center;margin-left:auto}
+#pages button{width:3.1vw;height:2.6vw;margin:0;justify-content:center;color:#49f4ce}
+#pages svg{width:1.9vw}
+#pages button:disabled{opacity:.25;color:white;cursor:default}
+#position{margin:0 .55vw}
+#query{position:absolute;bottom:calc(100% + 2.7vh);width:46vw;left:50%;transform:translateX(-50%);background:rgba(3,14,24,.92);font:inherit;color:white;border:.14vw solid #75979f;border-radius:.9vw;outline:none;padding:.73vw 1.15vw}
+#query::placeholder{color:#bccee0}
+#query:focus{border-color:#49f4ce;box-shadow:0 0 1.2vw #36e6c559}
+#query:focus ~ #cards .selected .art{box-shadow:0 .65vw 1.7vw #0007;transform:none}
+#query:focus ~ #cards .selected .art:before{display:none}
+@media(max-aspect-ratio:1/1){
+ nav{left:50%}nav button{margin:0 .3vw;padding:1.5vw;font-size:3.55vw}nav svg{width:4vw;margin-right:.85vw}
+ #pages button{width:5vw;height:6vw}#pages svg{width:4vw}
+ #query{bottom:calc(100% + 1.3vh);width:75vw;font-size:3vw;padding:.65vw 2vw;border-radius:1.7vw}
+ .search main{top:21vh}
+}
+.caption{display:block;overflow:hidden;text-overflow:ellipsis}
+.selected .caption.scroll{display:inline-block;overflow:visible;animation:title-scroll 8s linear infinite alternate}
+@keyframes title-scroll{0%,18%{transform:translateX(0)}82%,100%{transform:translateX(var(--shift))}}
+@media(prefers-reduced-motion:reduce){.selected .caption.scroll{animation:none;display:block;overflow:hidden}}

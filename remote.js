@@ -262,21 +262,17 @@ function init(){
     seasons=[{season:season?season[1]:null,episodes:episodes}];ei=selected;load();
   });
   if(!filmId)return fail('Не указан фильм');
-  request('scripts/kinogo.json',function(text){
-    var rows;
-    try{rows=JSON.parse(text);}catch(e){return fail('Не удалось загрузить каталог');}
-    rows.forEach(function(row){
-      if(row[3]===filmId){
-        var year=/\((\d{4})\)$/.exec(row[0]);
-        el('title').textContent=row[0].replace(/\s*\([^()]+\)$/,'');document.title=row[0];
-        el('cover').onerror=function(){
-          this.onerror=null;this.src='https://kinogo.online/uploads/mini/fullstory/'+row[2]+'.webp';
-        };
-        el('cover').src='img/posters/'+filmId+'.webp';
-        el('kind').textContent=row[1].indexOf('serialy/')===0?'СЕРИАЛ':'ФИЛЬМ'+(year?' · '+year[1]:'');
-      }
-    });
-    if(el('title').textContent==='Загрузка…')el('title').textContent='Домашний кинотеатр';
+  request('data/players/'+filmId.slice(-2)+'.json',function(text){
+    var row;
+    try{row=JSON.parse(text)[filmId];}catch(e){return fail('Не удалось загрузить каталог');}
+    if(row){
+      var year=/\((\d{4})\)$/.exec(row[0]);
+      el('title').textContent=row[0].replace(/\s*\([^()]+\)$/,'');document.title=row[0];
+      var localPoster=/\/(img\/posters\/\d+\.webp)$/.exec(row[2]);
+      el('cover').onerror=function(){this.onerror=null;this.src='img/aurora.jpg';};
+      el('cover').src=localPoster?localPoster[1]:row[2]||'img/aurora.jpg';
+      el('kind').textContent=row[1]==='series'?'СЕРИАЛ':'ФИЛЬМ'+(year?' · '+year[1]:'');
+    }else el('title').textContent='Кинотеатр';
     request('https://api.datavex.ws/embed/movie/'+filmId,function(html){
       try{seasons=sources(html);}catch(e){return fail('Не удалось прочитать данные фильма');}
       if(!seasons.length)return fail('Нет доступных видео');

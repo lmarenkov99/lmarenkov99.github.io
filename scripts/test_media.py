@@ -47,6 +47,43 @@ class CatalogTest(unittest.TestCase):
                 self.assertNotIn("link:https://kinogo.online", p.read_text())
                 self.assertNotIn("link:https://hdrezka.sh", p.read_text())
 
+    def test_pagination_and_resume(self):
+        from catalog import refresh
+        first = 'https://kinogo.online/filmy/'
+        cache = {}
+        visited = []
+        def fetch(url):
+            visited.append(url)
+            if url.endswith('.html'):
+                key = url.split('/')[-1].split('-')[0]
+                return f'<li data-src="https://api.datavex.ws/embed/movie/{key}">Плеер 1</li>'
+            n = 1 if url == first else int(url.rstrip('/').split('/')[-1])
+            target = f"/filmy/{n}-film.html"
+            return (f'<h2><a href="{target}">Movie {n} (2026)</a></h2>'
+                    f'<a href="{target}"><img data-src="/a{n}.webp" alt="Poster"></a>'
+                    '<a href="/serialy/15-sidetext.html">Side Bar</a>'
+                    f'<a href="/filmy/page/{n+1}/">Next</a>' if n < 4 else
+                    f'<h2><a href="{target}">Last</a></h2>')
+        def update(fn):
+            refresh(cache, first, "kinogo.online", "films", fn, 2, float('inf'))
+        update(fetch)
+        self.assertEqual(cache["next"], first+'page/3/')
+        self.assertEqual(cache["items"][0]["title"], "Movie 1 (2026)")
+        self.assertEqual(cache["items"][0]["image"], "https://kinogo.online/a1.webp")
+        def stop(url):
+            if url.endswith('3-film.html'):
+                raise HTTPError(url, 403, 'Denied', {}, None)
+            return fetch(url)
+        with self.assertRaises(HTTPError):
+            update(stop)
+        self.assertEqual(len(cache["items"]), 2)
+        update(fetch)
+        update(fetch)
+        self.assertIsNone(cache["next"])
+        self.assertEqual([x["embed"] for x in cache["items"]], ["1","2","3","4"])
+        self.assertEqual(visited.count(first+'1-film.html'), 1)
+        self.assertFalse(any('sidetext' in x for x in visited))
+
     def test_denied(self):
         calls = []
         def denied(url):
