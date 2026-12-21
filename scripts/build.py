@@ -401,7 +401,7 @@ def main():
             menu = build_catalogs(ROOT, base, False, browser, read_json, write_json, seconds=160)
     else:
         menu = build_catalogs(ROOT, base, args.offline, fetch, read_json, write_json)
-    launch = f"link:{base}/index.html?msx=1&v=5"
+    launch = f"link:{base}/index.html?msx=1&v=7"
     last_cat = None
     failures = 0
     for show in cfg["shows"]:

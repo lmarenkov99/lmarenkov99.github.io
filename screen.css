@@ -42,3 +42,9 @@ h2{font-size:2.25vw;margin:0 0 2vw}
   #actions button{height:5.5vh;padding:0 3vw;margin:1vh 0;border-radius:1.6vw}
   #sheet{width:82vw;font-size:4vw}h2{font-size:5vw}#options button{padding:3vw}
 }
+main:not(.playing) h1{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:3vw;line-height:1.13;margin:1.1vw 0 1.65vw}
+main:not(.playing) #actions button{height:3.85vw;margin:.55vw 0}
+@media(max-aspect-ratio:1/1){
+  main:not(.playing) h1{font-size:5.7vw;margin:1vh 0 2vh}
+  main:not(.playing) #actions button{height:5.2vh;margin:.9vh 0}
+}

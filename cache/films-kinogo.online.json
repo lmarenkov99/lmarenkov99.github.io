@@ -1,6 +1,6 @@
 {
  "url": "https://kinogo.online/filmy/",
- "next": "https://kinogo.online/filmy/page/11/",
+ "next": "https://kinogo.online/filmy/page/21/",
  "items": [
   {
    "title": "Колотун и волшебное королевство (2026)",
@@ -349,6 +349,24 @@
    "url": "https://kinogo.online/filmy/120292-asad.html",
    "image": "https://kinogo.online/uploads/mini/fullstory/7d9/10180fcb2cc7aea5a8068c3df3117.webp",
    "embed": "95140"
+  },
+  {
+   "title": "Гремучие змеи (2001)",
+   "url": "https://kinogo.online/filmy/25610-gremuchie-zmei.html",
+   "image": "https://kinogo.online/uploads/mini/fullstory/79e/61ac1bd38c413834bc51963261475.webp",
+   "embed": "39432"
+  },
+  {
+   "title": "Кукла / Моя ненастоящая жена (2025)",
+   "url": "https://kinogo.online/filmy/120110-kukla-moja-nenastojaschaja-zhena.html",
+   "image": "https://kinogo.online/uploads/mini/fullstory/3a8/318c7757dd396c1a9e877bb9bcba4.webp",
+   "embed": "90338"
+  },
+  {
+   "title": "Пола Х (1999)",
+   "url": "https://kinogo.online/filmy/8430-pola-h.html",
+   "image": "https://kinogo.online/uploads/mini/fullstory/386/cda6c72f08f21cb035d26e8e1c48f.webp",
+   "embed": "24695"
   }
  ]
 }

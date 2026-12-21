@@ -15,6 +15,7 @@ var catalogStamp=Date.now();
 var roots=['data/films.json','data/series.json','menu.json'];
 var genres={'95027':'Комедия','91271':'Драма','88781':'Спорт','88784':'Биография'};
 var counts={'94190':'1 сезон · 8 серий','94407':'1 сезон · 7 серий','90933':'2 сезона · 54 серии'};
+var watched=[],historyTab=4;
 var tab=0,atMenu=false,saved=[0,0,0],stack=[],items=[],page=-1,wide=false,requestId=0;
 function view(){return stack[stack.length-1];}
 function local(url,dir){
@@ -22,7 +23,7 @@ function local(url,dir){
   return result && result[1].indexOf('..')<0 ? result[1] : '';
 }
 function remember(){
-  try{sessionStorage.setItem('cinema4',JSON.stringify({tab:tab,stack:stack,saved:saved}));}catch(e){}
+  try{sessionStorage.setItem('cinema4',JSON.stringify({tab:tab,stack:stack,saved:saved,stamp:catalogStamp}));}catch(e){}
 }
 function get(path,done){
   var id=++requestId;
@@ -52,20 +53,19 @@ function highlight(){
     var sel=i===index&&!atMenu;
     cards.children[i].className=sel?'card selected':'card';
     cards.children[i].tabIndex=sel?0:-1;
-    if(sel){
-      var name=cards.children[i].querySelector('.name'),text=name.firstChild;
-      var extra=text.scrollWidth-name.clientWidth;
-      text.style.setProperty('--shift',-extra+'px');
-      text.className=extra>2?'caption scroll':'caption';
-    }
+
   }
   el('prev').disabled=view().index<size();
   el('next').disabled=page+size()>=items.length;
   el('position').innerHTML=items.length?'<strong>'+pad(view().index+1)+'</strong> / '+pad(items.length):'';
-  el('verb').textContent=atMenu?'Выбрать':items.length||el('status').textContent==='Загрузка…'?'Открыть':'Повторить';
+  el('verb').textContent=tab===historyTab&&!items.length?'К фильмам':atMenu?'Выбрать':items.length||el('status').textContent==='Загрузка…'?'Открыть':'Повторить';
 }
 function size(){return wide?6:4;}
 function caption(item){
+  if(item.record){
+    var r=item.record, label=r.done?'Просмотрено':WatchLog.clock(r.pos);
+    return [r.title,(r.season!=null?'С'+r.season+' · Э'+r.episode+' · ':'')+label];
+  }
   var title=item.title||'',meta=item.titleFooter||'';
   if(item.playerLabel && item.titleHeader)return [item.titleHeader,meta];
   if(wide)return [title,meta];
@@ -78,14 +78,36 @@ function part(parent,cls,text){
   var node=document.createElement('span');node.className=cls;node.textContent=text;
   parent.appendChild(node);return node;
 }
+function poster(item){
+  var url=item.image||view().cover;
+  return local(url,'img')||url;
+}
+var warmTimer,previews=[];
+function warmRow(){
+  previews=[];
+  for(var i=page+size();i<Math.min(page+2*size(),items.length);i++){
+    var url=poster(items[i]);
+    if(url){
+      var img=new Image();
+      img.src=url;previews.push(img);
+    }
+  }
+}
 function card(item,index){
   var b=document.createElement('button'),art=part(b,'art',''),img=new Image(),label=caption(item);
-  if(item.image || view().cover){
-    var url=item.image||view().cover;
+  var url=poster(item);
+  var id=(/#(\d+)$/.exec(item.action)||[])[1];
+  var record=item.record || WatchLog.find(id||view().path+'/'+index,watched);
+  if(record && record.wide)art.className+=' landscape';
+  if(url){
     img.alt='';img.onerror=function(){art.removeChild(img);};
-    img.src=local(url,'img')||url;art.appendChild(img);
+    img.src=url;art.appendChild(img);
   }
-  var name=part(b,'name','');part(name,'caption',label[0]);part(b,'meta',label[1]);
+  if(record&&record.duration>0){
+    var rail=part(art,'watched','');
+    part(rail,'','').style.width=Math.min(100,100*record.pos/record.duration)+'%';
+  }
+  part(b,label[0].length>19?'name long':'name',label[0]);part(b,'meta',label[1]);
   b.onmousemove=function(){if(atMenu||index!==view().index){atMenu=false;move(index);}};
   b.onclick=function(){atMenu=false;move(index);open();};
   cards.appendChild(b);
@@ -96,14 +118,24 @@ function move(index){
   var start=Math.floor(view().index/size())*size();
   if(page!==start){
     page=start;cards.textContent='';
+    clearTimeout(warmTimer);
+    warmTimer=setTimeout(warmRow,120);
     for(var i=start;i<Math.min(start+size(),items.length);i++)card(items[i],i);
   }
   highlight();
 }
 function load(){
-  items=[];page=-1;cards.textContent='';el('heading').textContent='';
+  clearTimeout(warmTimer);items=[];page=-1;cards.textContent='';el('heading').textContent='';
   el('status').textContent='Загрузка…';highlight();
   input.hidden=tab!==3||stack.length>1;
+  watched=WatchLog.all();
+  if(tab===historyTab){
+    ++requestId;
+    wide=false;document.body.className='history';
+    items=watched.map(function(r){return {record:r,image:r.image,action:'resume:'+r.route};});
+    el('status').textContent=items.length?'':WatchLog.available()?'Здесь появятся фильмы и сериалы, которые вы смотрели':'Хранилище истории недоступно';
+    move(view().index);return;
+  }
   if(!input.hidden){
     wide=false;document.body.className='search';
     input.value=view().query||'';
@@ -149,10 +181,14 @@ function section(n,menu){
   if(tab===3 && !atMenu)input.focus();
 }
 function open(){
+  if(tab===historyTab&&!items.length){section(0,false);return;}
   if(atMenu){atMenu=false;if(!input.hidden)input.focus();highlight();return;}
   if(!items.length && !input.hidden)return input.focus();
   if(!items.length){if(el('status').textContent!=='Загрузка…')load();return;}
   var item=items[view().index],action=item.action;
+  if(item.record){
+    view().index=0;remember();location.href='player.html?v=7&catalog=1#'+item.record.route;return;
+  }
   if(action.indexOf('content:')===0){
     var path=local(action,'data');
     if(!path)return;
@@ -161,7 +197,7 @@ function open(){
   var film=/^link:https?:\/\/[^#]+\/player\.html(?:\?v=\d+)?#(\d+)$/.exec(action);
   if(!film && action.indexOf('video:')!==0)return;
   remember();
-  location.href='player.html?v=5&catalog=1#'+(film?film[1]:view().path+'/'+view().index);
+  location.href='player.html?v=7&catalog=1#'+(film?film[1]:view().path+'/'+view().index);
 }
 function menu(){
   if(stack.length>1)section(tab,true);
@@ -219,7 +255,7 @@ el('prev').onclick=function(){turn(-1);};
 el('next').onclick=function(){turn(1);};
 var wheelTime=0;
 document.addEventListener('wheel',function(e){
-  if(!e.deltaY||Date.now()-wheelTime<300)return;
+  if(!e.deltaY||Date.now()-wheelTime<120)return;
   wheelTime=Date.now();turn(e.deltaY>0?1:-1);
 });
 el('back').onclick=back;el('menu').onclick=menu;el('confirm').onclick=open;
@@ -227,8 +263,10 @@ function restore(){
   var state;
   try{state=JSON.parse(sessionStorage.getItem('cinema4'));sessionStorage.removeItem('cinema4');}catch(e){}
   if(state && state.stack.length){
+    if(state.stamp && Date.now()-state.stamp<600000)catalogStamp=state.stamp;
     saved=state.saved;tab=state.tab;stack=state.stack;atMenu=false;load();
   }else if(!stack.length)section(0,false);
+  else load();
 }
 window.addEventListener('pageshow',function(e){if(e.persisted)restore();});
 restore();
