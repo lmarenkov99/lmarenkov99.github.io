@@ -154,11 +154,13 @@ function load(){
       if(shows.length===1){
         view().path=local(shows[0].data,'data');return load();
       }
-      data={headline:'Шоу',items:shows.map(function(s){return {title:s.label,action:'content:'+s.data};})};
+      data={headline:'Шоу',items:shows.map(function(s){
+        return {title:s.label,image:s.cover,titleFooter:s.summary,action:'content:'+s.data};
+      })};
     }
     items=data&&data.items?data.items.filter(function(row){return row.action;}):[];
     wide=tab===2 || stack.length>1;
-    document.body.className=wide?'wide':'';
+    document.body.className=shows?'shows':wide?'wide':'';
     el('heading').textContent=wide&&data?data.headline:'';
     el('status').textContent=items.length?'':'Каталог недоступен. Нажмите OK, чтобы повторить';
     move(view().index);

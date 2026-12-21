@@ -1,0 +1,294 @@
+{
+ "type": "pages",
+ "headline": "Маменькин сынок · 2 сезон",
+ "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-b.jpg",
+ "flag": "mamenkin-synok-s2",
+ "refocus": 1,
+ "template": {
+  "type": "default",
+  "layout": "0,0,3,2",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageOverlay": 1,
+  "round": true,
+  "progressColor": "#e6007e"
+ },
+ "items": [
+  {
+   "id": "mamenkin-synok-1900531",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900531-t.jpg",
+   "titleHeader": "1 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "71 мин · 01.09.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 1 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_OuYSS9qUyQ4m0yF/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 1 серия",
+    "info:text": "Юлия из Кемеровской области состоит в отношениях с мужчиной, который советуется с мамой во всём — даже насчёт того, когда ему жениться на Юле. Девушку это не устраивает, а вот Егор уверен: мама даёт только правильные советы. Поможет ли проект найти компромисс этому «треугольнику»?",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900531-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 1 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1900531-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1900626",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900626-t.jpg",
+   "titleHeader": "2 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "67 мин · 08.09.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 2 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_RG3fCRpG662565/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 2 серия",
+    "info:text": "После первого брака Артём съехал к маме, через какое-то время влюбился в Машу и позвал её жить в мамину квартиру. Вот только первое время мама жила на даче, а в последние полтора года вернулась жить в свою квартиру. Это очень изменило отношения Маши и Артёма…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900626-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 2 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1900626-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1900766",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900766-t.jpg",
+   "titleHeader": "3 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "65 мин · 20.09.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 3 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_OZ6SvSSffjYR7/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 3 серия",
+    "info:text": "Евгений с девушкой снимают двухкомнатную квартиру, где вторую комнату занимает мама Жени. Возлюбленной героя не нравится, что потенциальная свекровь не платит квартплату и завела себе отдельную полку в холодильнике. А маме Жени вообще не нравится его девушка…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900766-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 3 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1900766-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1900831",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900831-t.jpg",
+   "titleHeader": "4 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "63 мин · 27.09.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 4 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_xp0V8l9lKiICRhlq/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 4 серия",
+    "info:text": "Когда жена Павла была беременна, они вместе переехали в Новороссийск из Москвы. Сперва мама Павла приезжала в гости раз в два месяца, но, когда родилась вторая дочка, мужчина, не посоветовавшись с супругой, предложил своей маме жить с ними…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900831-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 4 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1900831-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1900896",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900896-t.jpg",
+   "titleHeader": "5 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "63 мин · 04.10.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 5 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_HFk5PgU8w9vemuG/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 5 серия",
+    "info:text": "Встречаем нового участника — Евгения! Он женат уже во второй раз — первая жена не нравилась его маме, поэтому пришлось развестись. Постигнет ли та же участь его вторую жену?",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900896-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 5 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1900896-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1900949",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900949-t.jpg",
+   "titleHeader": "6 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "71 мин · 11.10.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 6 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_szWtDfb5eBqJ08EC/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 6 серия",
+    "info:text": "Мама Кирилла уезжала из Тольятти, чтобы заработать сыну денег на учебу в университете. Пока она была в другом городе, Кирилл предложил своей девушке съехаться. Но когда он сообщил матери, что собрался жениться, мама вернулась в город, чтобы жить с ним.",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1900949-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 6 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1900949-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1901001",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901001-t.jpg",
+   "titleHeader": "7 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "71 мин · 18.10.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 7 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_7gxxWjM339F3yPH/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 7 серия",
+    "info:text": "Андрею 34 года, он уже 10 лет встречается с Мариной. Никаких ред-флагов за ним не наблюдалось, пока 3 года назад его не сократили на работе. Мама милостиво позвала сына с невесткой к себе, и взрослый мужчина потихоньку превратился в маленького мальчика. А ведь он сам скоро станет отцом!",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901001-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 7 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901001-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1901051",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901051-t.jpg",
+   "titleHeader": "8 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "63 мин · 25.10.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 8 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_imSaCu1jmsD5XDE/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 8 серия",
+    "info:text": "Николай женат уже 4 года, и раньше у них с супругой не было никаких проблем в отношениях. Но два месяца назад Николай сменил работу, лишился корпоративной квартиры и уговорил жену пожить какое-то время у мамы, чтобы сэкономить. Вот только теперь он уже не хочет съезжать от мамы…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901051-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 8 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901051-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1901151",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901151-t.jpg",
+   "titleHeader": "9 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "73 мин · 01.11.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 9 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_bPGEuLR4tQiInh3y/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 9 серия",
+    "info:text": "Алексея воспитывала приёмная мама, которую он ласково называет «бабулей». В детстве он был очень привязан к ней, но потом вырос, переехал в другой город и женился. Отношения с Любовью, заменившей ему родную мать, оставались близкими и тёплыми, но в рамках разумного. Однако стоило Любови Васильевне переехать к Алексею и его жене, как тот из взрослого, самостоятельного мужчины превратился в «сыну-корзину»…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901151-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 9 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901151-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1901216",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901216-t.jpg",
+   "titleHeader": "10 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "64 мин · 08.11.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 10 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_Eeaausq9ERWvrxA/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 10 серия",
+    "info:text": "Мурад родом из Дагестана, но несколько лет прожил в Москве. Там он познакомился с Кариной — молодые люди так сильно полюбили друг друга, что Карина даже сбежала из дома ради отношений с Мурадом. Пока они жили отдельно от родителей, у них всё было хорошо. Но поездка в Дагестан для знакомства с роднёй Мурада сильно затянулась — теперь он и вовсе не хочет уезжать от мамы…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901216-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 10 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901216-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1901276",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901276-t.jpg",
+   "titleHeader": "11 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "67 мин · 15.11.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 11 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_qWxwzRmFpX728JJ/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 11 серия",
+    "info:text": "Возлюбленная Андрея — бизнесвумен, у нее сеть творческих студий. Пара встречается уже два года, и девушка предложила съехаться, вот только есть нюанс… жить им придется с мамой Андрея.",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901276-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 11 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901276-b.jpg"
+   }
+  },
+  {
+   "id": "mamenkin-synok-1901451",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-t.jpg",
+   "titleHeader": "12 серия",
+   "title": "Маменькин сынок",
+   "titleFooter": "65 мин · 22.11.2026",
+   "playerLabel": "Маменькин сынок · 2 сезон, 12 серия",
+   "action": "video:https://media.u-tv.ru/videos/83914_oR2HTmArKg3o2dmp/master.m3u8",
+   "properties": {
+    "control:type": "extended",
+    "info:headline": "Маменькин сынок · 2 сезон, 12 серия",
+    "info:text": "Егору 24 года, он переехал из Волгограда в Москву к своей девушке. Изначально предполагалось, что молодые люди будут снимать квартиру вместе, но полгода назад в гости приехала мама Егора — и осталась жить с ними…",
+    "info:image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-b.jpg",
+    "resume:key": "url",
+    "trigger:background": "player:eject",
+    "trigger:back": "player:eject",
+    "progress:color": "#e6007e"
+   },
+   "selection": {
+    "headline": "Маменькин сынок · 2 сезон, 12 серия",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-b.jpg"
+   }
+  }
+ ]
+}

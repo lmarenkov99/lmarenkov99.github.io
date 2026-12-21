@@ -31,6 +31,13 @@ h1:empty,#status:empty{display:none}
 .wide .art{height:23.3vh}
 .wide .name{margin:.74vw 0 .07vw;font-size:1.7vw}
 .wide .meta{font-size:1.32vw}
+.shows main{top:21%}
+.shows h1{display:none}
+.shows .card{width:32%;max-width:58vh;margin:0 1.65vw}
+.shows .art{height:0;padding-top:85.56%}
+.shows .art img{position:absolute;top:0;left:0}
+.shows .name{font-size:2vw;margin-top:1.24vw}
+.shows .meta{font-size:1.48vw}
 footer{bottom:4.15vh;font-size:1.36vw;color:#d0dbe4}
 footer button{margin-right:2.8vw}
 kbd{font:650 1.12vw Onest,Arial,sans-serif;color:#f2f7fa;border:.105vw solid #aebdc9;border-radius:.8vw;width:2.94vw;height:2vw;margin-right:.72vw;justify-content:center}
@@ -90,6 +97,8 @@ nav svg{width:1.87vw;margin-right:.55vw}
 .landscape img{object-fit:contain}
 .history #status{color:#d8e6eb;margin:18vh auto;max-width:65vw}
 @media(max-aspect-ratio:1/1){
+ .shows .card{width:46%;margin:0 2%}
+ .shows .name{font-size:3.85vw}.shows .meta{font-size:3.2vw}
  nav{width:100%;justify-content:space-between}
  nav button{margin:0;padding:1.55vw .7vw;font-size:3.1vw}
  nav svg{width:3.2vw;margin-right:.65vw}

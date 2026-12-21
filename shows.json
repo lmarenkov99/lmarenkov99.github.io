@@ -8,6 +8,14 @@
       "url": "https://www.u-tv.ru/shows/mama-v-16/",
       "category": "Шоу",
       "icon": "child-care"
+    },
+    {
+      "slug": "mamenkin-synok",
+      "title": "Маменькин сынок",
+      "source": "u-tv",
+      "url": "https://www.u-tv.ru/shows/mamenkin-synok/",
+      "category": "Шоу",
+      "icon": "tv"
     }
   ]
 }

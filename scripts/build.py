@@ -79,6 +79,7 @@ def write_json(path, data):
 
 # убираем рекламные вставки, которые сайт кладёт в описание серий
 AD_PATTERNS = [
+    re.compile(r"В сети кафе-пекарен Цех85.*?Erid:\s*\S+\s*", re.S),
     re.compile(r"Официальная визуальная новелла.*?Erid:\s*\S+\s*", re.S),
     re.compile(r"\s*Реклама\.\s*Рекламодатель.*?Erid:\s*\S+\s*", re.S),
 ]
@@ -401,7 +402,7 @@ def main():
             menu = build_catalogs(ROOT, base, False, browser, read_json, write_json, seconds=160)
     else:
         menu = build_catalogs(ROOT, base, args.offline, fetch, read_json, write_json)
-    launch = f"link:{base}/index.html?msx=1&v=7"
+    launch = f"link:{base}/index.html?msx=1&v=8"
     last_cat = None
     failures = 0
     for show in cfg["shows"]:
@@ -421,12 +422,21 @@ def main():
             print("  ! нет данных, пропускаю", file=sys.stderr)
             continue
         print(f"  серий: {len(episodes)}")
-        url, _ = build_show(show, episodes, base, images, today, latest)
+        url, cover = build_show(show, episodes, base, images, today, latest)
+        art = f"img/{show['slug']}/cover.webp"
+        if os.path.isfile(os.path.join(ROOT, art)):
+            cover = f"{base}/{art}"
+        playable = [e for e in episodes if e.get("vid")]
+        seasons = len({e["s"] for e in playable})
+        count = len(playable)
+        summary = (f"{seasons} {plural(seasons, 'сезон', 'сезона', 'сезонов')} · "
+                   f"{count} {plural(count, 'серия', 'серии', 'серий')}")
         cat = show.get("category")
         if cat and cat != last_cat:
             menu.append({"type": "separator", "label": cat})
             last_cat = cat
-        menu.append({"icon": show.get("icon", "tv"), "label": show["title"], "data": url})
+        menu.append({"icon": show.get("icon", "tv"), "label": show["title"], "data": url,
+                     "cover": cover, "summary": summary})
 
     write_json(os.path.join(ROOT, "menu.json"), {
         "headline": cfg.get("title", "Media Station X"),

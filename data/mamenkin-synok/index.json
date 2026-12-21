@@ -1,0 +1,40 @@
+{
+ "type": "pages",
+ "headline": "Маменькин сынок",
+ "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-b.jpg",
+ "template": {
+  "type": "default",
+  "layout": "0,0,3,2",
+  "color": "msx-glass",
+  "imageFiller": "cover",
+  "imageOverlay": 1,
+  "round": true,
+  "progressColor": "#e6007e"
+ },
+ "items": [
+  {
+   "type": "teaser",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1898798-t.jpg",
+   "titleHeader": "Маменькин сынок",
+   "title": "1 сезон",
+   "titleFooter": "12 серий · 2025",
+   "action": "content:https://lmarenkov99.github.io/data/mamenkin-synok/s1.json",
+   "selection": {
+    "headline": "1 сезон",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1898798-b.jpg"
+   }
+  },
+  {
+   "type": "teaser",
+   "image": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-t.jpg",
+   "titleHeader": "Маменькин сынок",
+   "title": "2 сезон",
+   "titleFooter": "12 серий · 2026",
+   "action": "content:https://lmarenkov99.github.io/data/mamenkin-synok/s2.json",
+   "selection": {
+    "headline": "2 сезон",
+    "background": "https://lmarenkov99.github.io/img/mamenkin-synok/1901451-b.jpg"
+   }
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "headline": "Домашний кинотеатр",
  "background": "https://lmarenkov99.github.io/img/aurora.jpg",
- "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=7",
+ "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=8",
  "menu": [
   {
    "icon": "home",
@@ -14,7 +14,7 @@
       "layout": "3,2,6,1",
       "icon": "play-arrow",
       "label": "Открыть кинотеатр",
-      "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=7",
+      "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=8",
       "round": true
      }
     ]
@@ -37,7 +37,16 @@
   {
    "icon": "child-care",
    "label": "Мама в 16",
-   "data": "https://lmarenkov99.github.io/data/mama-v-16/index.json"
+   "data": "https://lmarenkov99.github.io/data/mama-v-16/index.json",
+   "cover": "https://lmarenkov99.github.io/img/mama-v-16/cover.webp",
+   "summary": "6 сезонов · 56 серий"
+  },
+  {
+   "icon": "tv",
+   "label": "Маменькин сынок",
+   "data": "https://lmarenkov99.github.io/data/mamenkin-synok/index.json",
+   "cover": "https://lmarenkov99.github.io/img/mamenkin-synok/cover.webp",
+   "summary": "2 сезона · 24 серии"
   }
  ]
 }
