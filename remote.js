@@ -23,6 +23,7 @@ function sources(text) {
 function el(id){return document.getElementById(id);}
 var video=el('film'),panel=el('panel'),picker=el('picker'),actions=el('actions'),options=el('options');
 var filmId=(/^[#](\d{1,10})$/.exec(location.hash)||/^\?tv=(\d{1,10})$/.exec(location.search)||[])[1];
+var collection=/^#(data\/[\w-]+\/(?:[a-f0-9]{20}\/)?\w+\.json)\/(\d+)$/.exec(location.hash);
 var seasons=[],si=0,ei=0,voices=[],heights=[],voice=0,quality=-1,ready=false,started=false;
 var hls=null,focus=0,pick=0,selectOption,hideTimer,noteTimer,error='';
 var preferredVoice='',preferredQuality=0,dash=null,dashTracks=[],deadline,attempt=0;
@@ -76,7 +77,9 @@ function list(label,entries,selected,fn){
 }
 function exit(){
   ++attempt;clearTimeout(deadline);if(hls)hls.destroy();if(dash)dash.reset();video.pause();
-  if(history.length>1)history.back();else location.replace('https://msx.benzac.de/exit.html');
+  if(history.length>1)history.back();
+  else if(/[?&]catalog=1\b/.test(location.search))location.replace('index.html?msx=1');
+  else location.replace('https://msx.benzac.de/exit.html');
 }
 function fail(reason){
   clearTimeout(deadline);ready=false;error=reason;started=false;focus=0;
@@ -98,7 +101,7 @@ function draw(){
   if(error)add(actions,'Повторить','',init);
   else add(actions,ready?(video.paused?(started?'Продолжить':'Смотреть'):'Пауза'):'Загрузка…','',toggle).disabled=!ready;
   if(seasons.length && seasons[si].season!=null){
-    add(actions,'Сезон',String(seasons[si].season),function(){
+    if(!collection)add(actions,'Сезон',String(seasons[si].season),function(){
       list('Сезон',seasons.map(function(s){return 'Сезон '+s.season;}),si,function(i){
         if(i!==si){si=i;ei=0;load();}
       });
@@ -154,6 +157,15 @@ function pickQuality(){
 }
 function load(hlsOnly){
   var ep=episode(),token=++attempt;
+  if(!collection && seasons[si].season!=null){
+    el('kind').textContent='СЕРИАЛ · СЕЗОН '+seasons[si].season+' · СЕРИЯ '+ep.episode;
+  }
+  if(ep.item){
+    document.title=el('title').textContent=ep.item.playerLabel||ep.item.title;
+    el('kind').textContent=ep.item.titleFooter||'КИНОТЕАТР';
+    el('cover').className='landscape';
+    el('cover').src=ep.item.image||'img/aurora.jpg';
+  }
   video.onloadedmetadata=null;video.onerror=null;
   started=false;ready=false;error='';clearTimeout(deadline);voices=[];heights=[];quality=-1;
   if(hls){hls.destroy();hls=null;}
@@ -199,7 +211,7 @@ function load(hlsOnly){
     return;
   }
   deadline=setTimeout(function(){if(!ready && token===attempt)fail('Время ожидания истекло');},22000);
-  if(window.Hls && Hls.isSupported()){
+  if(window.Hls && Hls.isSupported() && !ep.file){
     var h=hls=new Hls({autoStartLoad:false,maxBufferLength:25,enableWorker:false});
     h.on(Hls.Events.MANIFEST_PARSED,function(_,data){
       if(token!==attempt)return;
@@ -221,7 +233,7 @@ function load(hlsOnly){
       fail('Ошибка воспроизведения · '+e.details);
     });
     h.attachMedia(video);h.loadSource(ep.hls);
-  }else if(video.canPlayType('application/vnd.apple.mpegurl')){
+  }else if(ep.file||video.canPlayType('application/vnd.apple.mpegurl')){
     video.onloadedmetadata=function(){
       if(token!==attempt)return;
       setVoices(video.audioTracks||[]);ready=true;draw();
@@ -233,15 +245,35 @@ function load(hlsOnly){
 window.addEventListener('hashchange',function(){location.reload();});
 function init(){
   error='';seasons=[];si=ei=focus=0;ready=false;draw();
+  if(collection)return request(collection[1],function(text){
+    var page;
+    try{page=JSON.parse(text);}catch(e){return fail('Не удалось прочитать список видео');}
+    var episodes=[],selected=-1;
+    var season=/\/s(\d+)\.json$/.exec(collection[1]);
+    page.items.forEach(function(item,index){
+      if(!season && index!==Number(collection[2]))return;
+      var source=/^video:(https:\/\/[^\s]+\.(m3u8|webm|mp4))$/i.exec(item.action);
+      if(!source)return;
+      if(index===Number(collection[2]))selected=episodes.length;
+      episodes.push({episode:parseInt(item.titleHeader,10)||index+1,hls:source[1],
+        file:source[2]!=='m3u8',item:item});
+    });
+    if(selected<0)return fail('Этот формат доступен в стандартном меню MSX');
+    seasons=[{season:season?season[1]:null,episodes:episodes}];ei=selected;load();
+  });
   if(!filmId)return fail('Не указан фильм');
   request('scripts/kinogo.json',function(text){
     var rows;
     try{rows=JSON.parse(text);}catch(e){return fail('Не удалось загрузить каталог');}
     rows.forEach(function(row){
       if(row[3]===filmId){
-        el('title').textContent=row[0];document.title=row[0];
-        el('cover').src='https://kinogo.online/uploads/mini/fullstory/'+row[2]+'.webp';
-        el('kind').textContent=row[1].indexOf('serialy/')===0?'СЕРИАЛ':'ФИЛЬМ';
+        var year=/\((\d{4})\)$/.exec(row[0]);
+        el('title').textContent=row[0].replace(/\s*\([^()]+\)$/,'');document.title=row[0];
+        el('cover').onerror=function(){
+          this.onerror=null;this.src='https://kinogo.online/uploads/mini/fullstory/'+row[2]+'.webp';
+        };
+        el('cover').src='img/posters/'+filmId+'.webp';
+        el('kind').textContent=row[1].indexOf('serialy/')===0?'СЕРИАЛ':'ФИЛЬМ'+(year?' · '+year[1]:'');
       }
     });
     if(el('title').textContent==='Загрузка…')el('title').textContent='Домашний кинотеатр';

@@ -134,13 +134,18 @@ def build_catalogs(root, base, offline, fetch, read, write):
                 if entry.get("tracks") or entry.get("embed") or entry.get("trailer") or entry["url"] in entries_out:
                     entries_out.setdefault(entry["url"], {}).update(entry)
             for entry in entries_out.values():
-                items.append(detail(root, base, slug, entry, write))
+                poster = f"img/posters/{entry.get('embed')}.webp"
+                if os.path.isfile(os.path.join(root, poster)):
+                    entry["image"] = f"{base}/{poster}"
+                card = detail(root, base, slug, entry, write)
+                card.pop("titleFooter", None)
+                items.append(card)
         if not items:
             items.append({"title": "Каталог пока недоступен",
                           "titleFooter": "Нет данных от Kinogo и HDRezka", "layout": "0,0,12,2"})
         write(os.path.join(root, "data", slug + ".json"), {
             "type": "pages", "headline": title,
-            "template": {"type": "teaser", "layout": "0,0,2,3", "color": "msx-glass",
+            "template": {"type": "separate", "layout": "0,0,3,5", "color": "msx-glass",
                          "imageFiller": "contain", "round": True},
             "items": items,
         })

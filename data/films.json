@@ -2,8 +2,8 @@
  "type": "pages",
  "headline": "Фильмы",
  "template": {
-  "type": "teaser",
-  "layout": "0,0,2,3",
+  "type": "separate",
+  "layout": "0,0,3,5",
   "color": "msx-glass",
   "imageFiller": "contain",
   "round": true
@@ -11,26 +11,22 @@
  "items": [
   {
    "title": "Человек с мешком (2026)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/f8b/5a9df705cb86b81037a3cb0a60069.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/95027.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#95027"
   },
   {
    "title": "Сердце зверя (2026)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/8d3/8ac658ac5821bd89c282a3ef7adac.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/91271.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#91271"
   },
   {
    "title": "Битва моторов (2026)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/741/7912b4ea1bc4af656c4708e18a192.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/88781.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#88781"
   },
   {
    "title": "Рокки - это я (2026)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/9db/870af3ba4e3426cdfec7ac0611466.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/88784.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#88784"
   }
  ]

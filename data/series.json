@@ -2,8 +2,8 @@
  "type": "pages",
  "headline": "Сериалы",
  "template": {
-  "type": "teaser",
-  "layout": "0,0,2,3",
+  "type": "separate",
+  "layout": "0,0,3,5",
   "color": "msx-glass",
   "imageFiller": "contain",
   "round": true
@@ -11,20 +11,17 @@
  "items": [
   {
    "title": "Айда! (1 сезон)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/bc3/222c8092f1dd6a2ff193b06dd05d0.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/94190.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#94190"
   },
   {
    "title": "Три острова (1 сезон)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/651/4931a7352ffdc77092caf871a1bf6.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/94407.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#94407"
   },
   {
    "title": "История его служанки (1-2 сезон)",
-   "titleFooter": "kinogo.online",
-   "image": "https://kinogo.online/uploads/mini/fullstory/d27/b9fbfe0755b0f9ae4ba675a6d0d2b.webp",
+   "image": "https://lmarenkov99.github.io/img/posters/90933.webp",
    "action": "link:https://lmarenkov99.github.io/player.html?v=3#90933"
   }
  ]

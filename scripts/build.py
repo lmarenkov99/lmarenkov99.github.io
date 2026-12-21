@@ -395,7 +395,7 @@ def main():
     today = datetime.date.today()
     latest = []
     menu = build_catalogs(ROOT, base, args.offline, fetch, read_json, write_json)
-    home_back = None
+    launch = f"link:{base}/index.html?msx=1&v=4"
     last_cat = None
     failures = 0
     for show in cfg["shows"]:
@@ -415,8 +415,7 @@ def main():
             print("  ! нет данных, пропускаю", file=sys.stderr)
             continue
         print(f"  серий: {len(episodes)}")
-        url, back = build_show(show, episodes, base, images, today, latest)
-        home_back = home_back or back
+        url, _ = build_show(show, episodes, base, images, today, latest)
         cat = show.get("category")
         if cat and cat != last_cat:
             menu.append({"type": "separator", "label": cat})
@@ -425,8 +424,15 @@ def main():
 
     write_json(os.path.join(ROOT, "menu.json"), {
         "headline": cfg.get("title", "Media Station X"),
-        "background": home_back,
-        "menu": menu,
+        "background": f"{base}/img/aurora.jpg",
+        "action": launch,
+        "menu": [{
+            "icon": "home", "label": "Кинотеатр",
+            "data": {"type": "pages", "items": [{
+                "type": "control", "layout": "3,2,6,1", "icon": "play-arrow",
+                "label": "Открыть кинотеатр", "action": launch, "round": True,
+            }]},
+        }] + menu,
     })
     start = {
         "name": cfg.get("title", "Media Station X"),

@@ -1,7 +1,25 @@
 {
  "headline": "Домашний кинотеатр",
- "background": "https://lmarenkov99.github.io/img/mama-v-16/1901480-b.jpg",
+ "background": "https://lmarenkov99.github.io/img/aurora.jpg",
+ "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=4",
  "menu": [
+  {
+   "icon": "home",
+   "label": "Кинотеатр",
+   "data": {
+    "type": "pages",
+    "items": [
+     {
+      "type": "control",
+      "layout": "3,2,6,1",
+      "icon": "play-arrow",
+      "label": "Открыть кинотеатр",
+      "action": "link:https://lmarenkov99.github.io/index.html?msx=1&v=4",
+      "round": true
+     }
+    ]
+   }
+  },
   {
    "icon": "movie",
    "label": "Фильмы",
