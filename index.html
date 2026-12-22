@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Кинотеатр</title>
 <link rel="stylesheet" href="theme.css?v=5">
-<link rel="stylesheet" href="cinema.css?v=8">
+<link rel="stylesheet" href="cinema.css?v=9">
 </head>
 <body>
 <header>
@@ -20,6 +20,10 @@
   <time id="clock"></time>
 </header>
 <main>
+  <div id="filters" role="group" aria-label="Доступность" hidden>
+    <button id="all">Все</button>
+    <button id="playable">Можно смотреть</button>
+  </div>
   <input id="query" type="search" autocomplete="off" placeholder="Название фильма или сериала" aria-label="Название фильма или сериала" hidden>
   <h1 id="heading"></h1>
   <div id="cards" role="group" aria-label="Каталог"></div>
@@ -35,7 +39,20 @@
     <button id="next" aria-label="Следующая страница"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
   </div>
 </footer>
+<aside id="info" role="dialog" aria-modal="true" aria-labelledby="info-title" hidden>
+  <div class="info-body">
+    <img id="info-cover" alt="">
+    <div>
+      <div id="info-kind"></div>
+      <h2 id="info-title"></h2>
+      <div id="info-meta"></div>
+      <p id="info-text"></p>
+      <p class="unavailable">Видео недоступно в нашем плеере</p>
+      <button id="dismiss">Назад</button>
+    </div>
+  </div>
+</aside>
 <script src="watch.js?v=7"></script>
-<script src="cinema.js?v=8"></script>
+<script src="cinema.js?v=9"></script>
 </body>
 </html>

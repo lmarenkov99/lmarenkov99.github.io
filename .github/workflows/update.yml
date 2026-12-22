@@ -33,8 +33,11 @@ jobs:
       - name: Собрать меню
         run: |
           python3 -B scripts/test_media.py
+          python3 -B scripts/test_kinozed.py
           node scripts/test_remote.js
           python3 -Bu scripts/build.py --browser
+      - name: Обновить список фильмов и сериалов Kinozed
+        run: python3 -Bu scripts/kinozed.py
       - name: Сохранить изменения
         env:
           GH_TOKEN: ${{ github.token }}

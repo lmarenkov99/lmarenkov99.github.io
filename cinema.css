@@ -104,3 +104,37 @@ nav svg{width:1.87vw;margin-right:.55vw}
  nav svg{width:3.2vw;margin-right:.65vw}
  #status{font-size:4vw}.watched{bottom:2.4vw}
 }
+/* Availability switch, reachable with Up from the first row. */
+[hidden]{display:none!important}
+#filters{position:absolute;left:0;bottom:calc(100% + 3.2vh);display:flex;align-items:center;padding:.3vw;border-radius:2vw;background:#03131fe6;border:1px solid #ffffff2b}
+#filters button{padding:.49vw 1.18vw;font-size:1.28vw;font-weight:600;color:#bed1db;border-radius:1.8vw}
+#filters button[aria-pressed=true]{color:#52f6d2;background:#12423f}
+#filters.focused button[aria-pressed=true]{color:#022624;background:#49f4ce}
+#filters button:hover{color:white}
+.search #query{left:auto;right:0;transform:none;width:60%}
+.catalog-only .fallback{position:absolute;top:43%;width:100%;text-align:center;padding:0 10%;font-size:1.65vw;max-height:4.7em;overflow:hidden}
+.catalog-only img{position:relative}
+.info-label{position:absolute;bottom:.85vw;left:.85vw;padding:.32vw .68vw;font-size:1.1vw;font-weight:600;color:#edf4fc;background:#071420ed;border-radius:.5vw}
+.selected .catalog-only:before{display:none}
+#info{position:fixed;top:0;bottom:0;left:0;right:0;z-index:3;display:flex;align-items:center;justify-content:center;background:#020c16f7}
+.info-body{width:84vw;display:flex;align-items:center}
+#info-cover{width:26vw;height:66vh;object-fit:cover;border-radius:1.25vw;margin-right:5vw;box-shadow:0 1vw 3vw #0007}
+#info-kind{font-size:1.25vw;color:#49f4ce;letter-spacing:.13em;font-weight:700}
+#info-title{margin:1vw 0;font-size:3.1vw;line-height:1.1}
+#info-meta{font-size:1.45vw;color:#aec4d4;line-height:1.4}
+#info-text{line-height:1.45;font-size:1.65vw}
+.unavailable{color:#f5cf98;font-size:1.45vw}
+#dismiss{padding:.9vw 3vw;background:#49f4ce;color:#03212a;border-radius:.85vw;font-weight:700}
+@media(max-aspect-ratio:1/1){
+ .library main,.search main{top:26vh}
+ #filters{bottom:calc(100% + 2.3vh);padding:.5vw;border-radius:4vw}
+ #filters button{font-size:2.55vw;border-radius:3vw;padding:1.15vw}
+ .search #query{width:56%;font-size:2.8vw;bottom:calc(100% + 2.3vh);padding:1.15vw}
+ .info-label{font-size:2.7vw;padding:.9vw 1.5vw;bottom:1.5vw;left:1.5vw}
+ .catalog-only .fallback{font-size:3.3vw}
+ #info-cover{display:none}
+ #info-kind,#info-meta,.unavailable{font-size:3.4vw}
+ #info-title{font-size:6vw;margin:3vw 0}
+ #info-text,#dismiss{font-size:3.85vw}
+ #dismiss{padding:2vw 5vw}
+}
